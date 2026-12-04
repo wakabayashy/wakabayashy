@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**15 projects:** 1 complete public release · 7 projects entering or in Beta testing · 7 projects in translation, editing or technical development.
+**15 projects:** 1 complete public release · 8 projects in private Beta testing · 6 projects in translation, editing or technical development.
 
 **[RetroGameTalk — All My Projects Overview (November 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -17,7 +17,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | Sakura Wars 2 | Sega Dreamcast | **Translation and editing in progress** |
 | Sakura Wars 3: Is Paris Burning? | Sega Dreamcast | **Early development — translation just started** |
 | Sakura Wars 4 | Sega Dreamcast | **Beta testing in progress** — private access on request |
-| [Sakura Wars V: Episode 0 — Samurai Girl of the Wild West](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English) | PlayStation 2 | **English translation complete — entering private Beta testing** |
+| [Sakura Wars V: Episode 0 — Samurai Girl of the Wild West](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English) | PlayStation 2 | **English translation complete — private Beta testing in progress** |
 | Langrisser Millennium | Sega Dreamcast | **Beta testing in progress** — private access on request |
 | Langrisser Millennium WS: The Last Century | Bandai WonderSwan | **Complete — v1.0 released** |
 | Dragon Quest Heroes I & II | Nintendo Switch | **Beta testing in progress** — private access on request |
@@ -26,17 +26,17 @@ This page is the central overview of my current projects. Statuses were updated 
 | Tengai Makyō: Ziria – Haruka Naru Jipang | Xbox 360 | **In development** — approximately 50% of dialogue translated |
 | Sengoku BASARA 4 Sumeragi | PlayStation 3 | **English script translated and integrated; editing and Beta preparation** |
 | Sengoku BASARA HD Collection | PlayStation 3 | **Translation and editing in progress** |
-| Hundred Swords | Sega Dreamcast | **Official PC English translation port — adaptation and editing in progress** |
+| Hundred Swords | Sega Dreamcast | **Official PC English translation port — private Beta testing in progress** |
 
 ---
 
 ## 🗡️ Hundred Swords — Sega Dreamcast
 
-**Status: Official PC English translation port — Dreamcast adaptation and editing in progress**
+**Status: Official PC English translation port — private Beta testing in progress**
 
 This project ports the existing **official English PC translation** of Hundred Swords to the Sega Dreamcast. It is an adaptation of the existing PC localization, not a new translation from Japanese.
 
-The English text is being transferred, adapted and edited for the Dreamcast version. Further technical work and validation are required before a public Beta or release can be announced. **No public patch is currently available, and in-game Flycast validation has not yet been completed.**
+The official PC English text has been ported and adapted for the Dreamcast version. **Private Beta testing is now underway** to identify any remaining issues with text, fonts, interfaces and technical integration. No public patch or release is available yet.
 
 - **Source:** Official English PC version
 - **Target:** Sega Dreamcast
@@ -137,17 +137,17 @@ The English translation project for Sakura Wars 4 is currently undergoing Beta t
 
 ## 🌸 Sakura Wars V: Episode 0 — Samurai Girl of the Wild West — PlayStation 2
 
-**Status: English translation and integration complete — entering private Beta testing (November 28, 2026)**
+**Status: English translation and integration complete — private Beta testing in progress**
 
 *Sakura Taisen V Episode 0: Kouya no Samurai Musume* is a PlayStation 2 action-adventure prequel to *Sakura Wars: So Long, My Love*, starring Gemini Sunrise and her horse Rally.
 
-The English translation and technical integration have now reached the Beta handoff stage. The completed work covers story dialogue, character exchanges, LIPS choices, menus, interfaces, logo and other graphics, tutorials and presentation text, including movie-related and credits resources.
+The English translation and technical integration are now undergoing private Beta testing. The completed work covers story dialogue, character exchanges, LIPS choices, menus, interfaces, logo and other graphics, tutorials and presentation text, including movie-related and credits resources.
 
-**Translation is complete, but the patch has not yet been approved by a full Beta playthrough.** The next step is testing in PCSX2 for text overflow, cutscenes and voice timing, remaining Japanese, game progression and technical problems. Fixes may still be necessary.
+**Translation is complete, but the patch has not yet been approved by a full Beta playthrough.** The current Beta focuses on testing in PCSX2 for text overflow, cutscenes and voice timing, remaining Japanese, game progression and technical problems. Fixes may still be necessary.
 
 - **Platform:** PlayStation 2 (Japanese release)
 - **Game:** Sakura Taisen V Episode 0: Kouya no Samurai Musume
-- **Patch status:** Cumulative English build ready for private Beta testing
+- **Patch status:** Cumulative English build in private Beta testing
 - **Beta access:** Private, coordinated through Discord; request access from wakabayashy
 - **Public release:** Not announced
 - [Detailed GitHub project page](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English)
@@ -303,7 +303,7 @@ My Discord server is the central place for project updates, Beta testing, bug re
 
 **Discord:** https://discord.gg/qf33SZmpn
 
-The seven projects entering or undergoing private Beta testing are:
+The eight projects currently undergoing private Beta testing are:
 
 - Sakura Wars 1
 - Sakura Wars 4
@@ -311,13 +311,14 @@ The seven projects entering or undergoing private Beta testing are:
 - Dragon Quest Heroes I & II
 - Cross Edge Dash
 - Super Robot Wars XO
-- Sakura Wars V: Episode 0 (PlayStation 2) — entering Beta testing
+- Sakura Wars V: Episode 0 (PlayStation 2)
+- Hundred Swords (Dreamcast)
 
 **Beta access for these projects is private and available on request through Discord.** Contact me directly; I can authorize access for interested testers.
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
-For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current seven-project Beta recruitment.
+For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current eight-project Beta recruitment.
 
 ---
 
