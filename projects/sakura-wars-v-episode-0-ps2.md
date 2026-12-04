@@ -8,7 +8,7 @@
 
 **Platform:** PlayStation 2
 
-> **Status (November 28, 2026): English translation and integration completed — entering private Beta testing.**
+> **Status: English translation and integration complete — private Beta testing in progress.**
 
 ## About the game
 
@@ -16,9 +16,9 @@ Sakura Wars V: Episode 0 is a PlayStation 2 action-adventure prequel to *Sakura 
 
 The Japanese PlayStation 2 version was released in 2004.
 
-## English Translation — Beta Handoff
+## English Translation — Private Beta
 
-My translation and editing work has reached a cumulative testing build, and the project is now **entering private Beta testing**.
+The cumulative English translation build is now **undergoing private Beta testing**.
 
 This build includes English work on:
 
