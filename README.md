@@ -2,11 +2,11 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**15 projects:** 1 complete public release · 8 projects in private Beta testing · 6 projects in translation, editing or technical development.
+**15 projects:** 1 complete public release · 9 projects in private Beta testing · 5 projects in translation, editing or technical development.
 
 **[RetroGameTalk — All My Projects Overview (November 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
-This page is the central overview of my current projects. Statuses were updated on **November 28, 2026**.
+This page is the central overview of my current projects. Statuses were updated on **December 5, 2026**.
 
 ## Project Status Overview
 
@@ -14,7 +14,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | --- | --- | --- |
 | Sakura Wars 1 | Sega Dreamcast | **Beta testing in progress** — private access on request |
 | [Sakura Taisen: Atsuki Chishio ni (Sakura Wars: In Hot Blood)](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English) | PlayStation 2 | **Menus/interface translation in progress** — awaiting Sakura Wars 1 Dreamcast Beta completion for dialogue port |
-| Sakura Wars 2 | Sega Dreamcast | **Translation and editing in progress** |
+| Sakura Wars 2 | Sega Dreamcast | **Private Beta testing in progress** — access on request |
 | Sakura Wars 3: Is Paris Burning? | Sega Dreamcast | **Early development — translation just started** |
 | Sakura Wars 4 | Sega Dreamcast | **Beta testing in progress** — private access on request |
 | [Sakura Wars V: Episode 0 — Samurai Girl of the Wild West](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English) | PlayStation 2 | **English translation complete — private Beta testing in progress** |
@@ -99,11 +99,11 @@ This is my English localization project for the PlayStation 2 remake of the firs
 
 ## 🌸 Sakura Wars 2 — Sega Dreamcast
 
-**Status: Translation and editing in progress**
+**Status: Private Beta testing in progress**
 
-The English translation of Sakura Wars 2 for Dreamcast is currently in development.
+The current English Dreamcast build is now being tested in private Beta. Testing and feedback focus on story dialogue, LIPS choices, menus, visual presentation, text layout and potential progression or technical issues.
 
-Both the translation and the editing work are ongoing. Further information and progress updates will be added here as the project advances.
+**Beta access:** Private, on request via Discord. No public release has been announced.
 
 - [GitHub repository](https://github.com/wakabayashy/Sakura-Wars-2-Dreamcast-English)
 
@@ -303,9 +303,10 @@ My Discord server is the central place for project updates, Beta testing, bug re
 
 **Discord:** https://discord.gg/qf33SZmpn
 
-The eight projects currently undergoing private Beta testing are:
+The nine projects currently undergoing private Beta testing are:
 
 - Sakura Wars 1
+- Sakura Wars 2
 - Sakura Wars 4
 - Langrisser Millennium (Dreamcast)
 - Dragon Quest Heroes I & II
@@ -318,7 +319,7 @@ The eight projects currently undergoing private Beta testing are:
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
-For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current eight-project Beta recruitment.
+For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current nine-project Beta recruitment.
 
 ---
 
