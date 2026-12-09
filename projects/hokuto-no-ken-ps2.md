@@ -1,3 +1,7 @@
+> **This project now has a dedicated GitHub repository:** [Hokuto no Ken — PlayStation 2 English Localization](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English). The current project information is maintained there.
+
+---
+
 # Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden — PlayStation 2 English Localization
 
 > **Status: English localization project — early development.**
