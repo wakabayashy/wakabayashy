@@ -4,7 +4,7 @@ Fan translations, localization work, game ports and preservation projects.
 
 **21 projects:** 1 complete public release · 9 projects in private Beta testing · 11 projects in translation, editing or technical development.
 
-**[RetroGameTalk — All My Projects Overview (November 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
+**[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
 This page is the central overview of my current projects. Statuses were updated on **December 9, 2026**.
 
@@ -352,7 +352,7 @@ For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue trans
 
 **[Visit the wakabayashy GitHub profile](https://github.com/wakabayashy)** for the central project overview, available repositories and published releases.
 
-There are **15 active projects**, and all **15 now have dedicated GitHub repositories**. Only publicly available releases are linked.
+There are **21 active projects**. **15 have dedicated project repositories**; the six newly announced projects currently have individual project pages in this profile repository while their dedicated repositories are being prepared. Only publicly available releases are linked.
 
 ---
 
