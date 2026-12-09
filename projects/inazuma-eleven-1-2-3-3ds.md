@@ -1,10 +1,10 @@
 # Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS English Translation
 
-> **Status: English translation and editing in progress — early development.**
+> **Status: Official English localization port — early development.**
 
 A localization project for **Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu**, the Nintendo 3DS compilation.
 
-**This project is specifically a port of the existing official English localization**, adapted for the Japanese 3DS compilation. It is not a new AI-assisted translation. The work focuses on transferring and adapting the officially translated content to this version's resources and technical format.
+**This project ports the official English translations from the individually released Western versions of each game (Europe and North America, as applicable)** to the Japanese 3DS compilation. The goal is to transfer and adapt the existing official English text, not to create a new translation from Japanese.
 
 Initial in-game logo/title-screen work is already visible. Adaptation, editing and technical integration are ongoing.
 
@@ -14,7 +14,7 @@ Initial in-game logo/title-screen work is already visible. Adaptation, editing a
 - **Beta testing:** Not started
 - **Public release:** Not announced
 
-This project is at an early stage. More progress will be shared as the work advances; please be patient.
+This project is at an early stage. Follow the [dedicated GitHub repository](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English) for current information.
 
 **Project / release:** wakabayashy
 
