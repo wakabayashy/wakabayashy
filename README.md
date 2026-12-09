@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**23 projects:** 1 published release · 1 completed patch for public release alongside the announcement · 9 projects in private Beta testing · 12 projects in development (including Sakura Wars GB2 in finalization).
+**23 projects:** 2 complete public releases · 9 projects in private Beta testing · 12 projects in development (including Sakura Wars GB2 in finalization).
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -33,7 +33,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Sengoku BASARA: Chronicle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
 | [Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English) | Nintendo 3DS | **Official English localization port — early development** |
 | [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English) | Game Boy Color | **Finalization in progress — coming very soon** |
-| [Sengoku BASARA X](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English) | PlayStation 2 | **English patch complete — public release alongside announcement** |
+| [Sengoku BASARA X](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English) | PlayStation 2 | **Complete — [v1.0 released](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0)** |
 | [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English) | Nintendo Switch | **Official PC English localization port — early development; Rebellion-exclusive content to be translated** |
 
 ---
@@ -307,7 +307,7 @@ Further progress updates and project information will be added as the work advan
 
 ## Newly Announced Projects — December 2026
 
-Eight additional projects are being introduced. **Six are in early development, Sakura Wars GB2 is in its finalization phase and coming very soon, and Sengoku BASARA X is complete for immediate public release alongside the announcement.**
+Eight additional projects are being introduced. **Six are in early development, Sakura Wars GB2 is in its finalization phase and coming very soon, and Sengoku BASARA X v1.0 is now publicly available.**
 
 - **[Soukaigi — PlayStation (PS1)](https://github.com/wakabayashy/Soukaigi-PS1-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Sengoku BASARA: Battle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
@@ -316,9 +316,9 @@ Eight additional projects are being introduced. **Six are in early development, 
 - **[Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English):** Port of the official English translations from the individual Western releases of the games (Europe and North America, as applicable) to the Japanese 3DS compilation; adaptation and integration are ongoing.
 - **[Sakura Wars GB2: Mission Thunderbolt — Game Boy Color](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English):** In the finalization phase, with the English patch expected very soon. No exact release date has been announced. The previously shown logo was a design preview.
 - **[BLADE ARCUS Rebellion from Shining — Nintendo Switch](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English):** Port of the official English localization from the earlier PC game *Blade Arcus from Shining: Battle Arena* (2016). Shared content will use the existing official English text; new and changed content exclusive to Rebellion will be translated and integrated separately. Early development; no Beta or release date announced.
-- **[Sengoku BASARA X — PlayStation 2](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English):** Completed English patch for immediate public release with the announcement. The game has been extensively tested. The localization includes the title screen, menus, character and stage selection, move displays, battle interface, gallery and opening subtitles. Players are welcome to report any remaining bugs.
+- **[Sengoku BASARA X — PlayStation 2](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English):** Complete English patch, [v1.0 publicly released on December 9, 2026](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0). The game has been extensively tested. The localization includes the title screen, menus, character and stage selection, move displays, battle interface, gallery and opening subtitles. Players are welcome to report any remaining bugs.
 
-Please be patient with the six early-development projects. Sakura Wars GB2 is nearing completion, and Sengoku BASARA X is the public release accompanying the announcement.
+Please be patient with the six early-development projects. Sakura Wars GB2 is nearing completion, and Sengoku BASARA X v1.0 is available now.
 
 ---
 
@@ -342,7 +342,7 @@ The nine projects currently undergoing private Beta testing are:
 
 **Beta access for these projects is private and available on request through Discord.** Contact me directly; I can authorize access for interested testers.
 
-**Sengoku BASARA X is not a Beta project:** the completed English patch is for public release alongside the announcement. Players are welcome to report any remaining bugs.
+**Sengoku BASARA X is not a Beta project:** the complete English patch is [publicly available as v1.0](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0). Players are welcome to report any remaining bugs.
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
@@ -355,7 +355,7 @@ For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue trans
 - [RetroGameTalk — November 2026 project overview](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)
 - [Sakura Wars: In Hot Blood (PS2)](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English)
 - [Sakura Wars V: Episode 0 (PS2)](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English)
-- [Sengoku BASARA X (PS2)](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English)
+- [Sengoku BASARA X (PS2)](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English) — [Download v1.0](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/download/v1.0/Sengoku_BASARA_X_English_v1.0.zip)
 - [Soukaigi (PS1)](https://github.com/wakabayashy/Soukaigi-PS1-English)
 - [Sengoku BASARA: Battle Heroes (PSP)](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English)
 - [Saint Seiya Omega: Ultimate Cosmo (PSP)](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English)
