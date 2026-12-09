@@ -1,6 +1,6 @@
 # Sengoku BASARA X — PlayStation 2 English Translation
 
-> **Status: English patch complete — public release alongside the announcement.**
+> **Status: Complete — v1.0 publicly released on December 9, 2026!**
 
 An English translation project for **Sengoku BASARA X** on PlayStation 2.
 
@@ -8,11 +8,11 @@ An English translation project for **Sengoku BASARA X** on PlayStation 2.
 
 Sengoku BASARA X is a fighting game in the Sengoku BASARA series. This project provides an English patch for the Japanese PlayStation 2 version.
 
-## Current Status — Release Ready
+## Current Status — Released
 
-The English patch is complete and intended for **immediate public availability alongside the release announcement**.
+The English patch is complete and **v1.0 is now publicly available**.
 
-The game has already been extensively tested by me. Since this is a fighting game, I have been able to test most of the game and its core gameplay. The patch is considered ready for release.
+The game has already been extensively tested by me. Since this is a fighting game, I have been able to test most of the game and its core gameplay. The patch has been released following this testing.
 
 This is not a Beta recruitment phase. Players are welcome to report any additional bugs they discover while playing, so that any remaining issues can be investigated.
 
@@ -20,8 +20,9 @@ This is not a Beta recruitment phase. Players are welcome to report any addition
 - **Genre:** Fighting game
 - **English patch:** Complete
 - **Testing:** Extensive gameplay testing performed
-- **Availability:** Immediate release alongside the announcement
-- **Public patch link:** Distributed with the release announcement; link to be added when confirmed
+- **Availability:** Public release — v1.0
+- **Release page:** [v1.0](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0)
+- **Public patch download:** [Sengoku_BASARA_X_English_v1.0.zip](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/download/v1.0/Sengoku_BASARA_X_English_v1.0.zip)
 
 ## Screenshots
 
