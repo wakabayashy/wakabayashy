@@ -1,6 +1,6 @@
 # Sengoku BASARA X — PlayStation 2 English Translation
 
-> **Status: English patch complete — ready for immediate public release alongside the announcement.**
+> **Status: English patch complete — public release alongside the announcement.**
 
 An English translation project for **Sengoku BASARA X** on PlayStation 2.
 
@@ -10,7 +10,7 @@ Sengoku BASARA X is a fighting game in the Sengoku BASARA series. This project p
 
 ## Current Status — Release Ready
 
-The English patch is prepared and will be made available **immediately alongside the release announcement**.
+The English patch is complete and intended for **immediate public availability alongside the release announcement**.
 
 The game has already been extensively tested by me. Since this is a fighting game, I have been able to test most of the game and its core gameplay. The patch is considered ready for release.
 
@@ -21,11 +21,11 @@ This is not a Beta recruitment phase. Players are welcome to report any addition
 - **English patch:** Complete
 - **Testing:** Extensive gameplay testing performed
 - **Availability:** Immediate release alongside the announcement
-- **Public patch link:** To be added with the release announcement
+- **Public patch link:** Distributed with the release announcement; link to be added when confirmed
 
 ## Screenshots
 
-In-game screenshots will be added to the project information when the release announcement is published.
+Ten in-game screenshots have been prepared for the release announcement. See the [dedicated GitHub repository](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English) for the project details.
 
 ## Community
 
