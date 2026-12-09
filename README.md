@@ -2,11 +2,11 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**15 projects:** 1 complete public release · 9 projects in private Beta testing · 5 projects in translation, editing or technical development.
+**21 projects:** 1 complete public release · 9 projects in private Beta testing · 11 projects in translation, editing or technical development.
 
 **[RetroGameTalk — All My Projects Overview (November 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
-This page is the central overview of my current projects. Statuses were updated on **December 5, 2026**.
+This page is the central overview of my current projects. Statuses were updated on **December 9, 2026**.
 
 ## Project Status Overview
 
@@ -27,6 +27,12 @@ This page is the central overview of my current projects. Statuses were updated 
 | Sengoku BASARA 4 Sumeragi | PlayStation 3 | **English script translated and integrated; editing and Beta preparation** |
 | Sengoku BASARA HD Collection | PlayStation 3 | **Translation and editing in progress** |
 | Hundred Swords | Sega Dreamcast | **Official PC English translation port — private Beta testing in progress** |
+| [Soukaigi](https://github.com/wakabayashy/wakabayashy/blob/main/projects/soukaigi-ps1.md) | PlayStation (PS1) | **Translation and editing in progress** — early development |
+| [Sengoku BASARA: Battle Heroes](https://github.com/wakabayashy/wakabayashy/blob/main/projects/sengoku-basara-battle-heroes-psp.md) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
+| [Saint Seiya Omega: Ultimate Cosmo](https://github.com/wakabayashy/wakabayashy/blob/main/projects/saint-seiya-omega-ultimate-cosmo-psp.md) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
+| [Sengoku BASARA: Chronicle Heroes](https://github.com/wakabayashy/wakabayashy/blob/main/projects/sengoku-basara-chronicle-heroes-psp.md) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
+| [Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu](https://github.com/wakabayashy/wakabayashy/blob/main/projects/inazuma-eleven-1-2-3-3ds.md) | Nintendo 3DS | **Translation and editing in progress** — early development |
+| [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/wakabayashy/blob/main/projects/sakura-wars-gb2-gbc.md) | Game Boy Color | **Translation and editing in progress** — early development |
 
 ---
 
@@ -294,6 +300,21 @@ The English translation and editing work for Sengoku BASARA HD Collection on Pla
 Further progress updates and project information will be added as the work advances.
 
 - [GitHub repository](https://github.com/wakabayashy/Sengoku-BASARA-HD-Collection-English)
+
+---
+
+## Newly Announced Projects — December 2026
+
+Six additional projects are now underway. All six are in early development, and no Beta or public release dates have been announced.
+
+- **[Soukaigi — PlayStation (PS1)](projects/soukaigi-ps1.md):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
+- **[Sengoku BASARA: Battle Heroes — PSP](projects/sengoku-basara-battle-heroes-psp.md):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
+- **[Saint Seiya Omega: Ultimate Cosmo — PSP](projects/saint-seiya-omega-ultimate-cosmo-psp.md):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
+- **[Sengoku BASARA: Chronicle Heroes — PSP](projects/sengoku-basara-chronicle-heroes-psp.md):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
+- **[Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS](projects/inazuma-eleven-1-2-3-3ds.md):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
+- **[Sakura Wars GB2: Mission Thunderbolt — Game Boy Color](projects/sakura-wars-gb2-gbc.md):** Translation and editing are ongoing. The logo shown so far is only a preview and has not yet been integrated.
+
+These projects are all in progress. Please be patient; more screenshots and progress updates will follow.
 
 ---
 
