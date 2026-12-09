@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**21 projects:** 1 complete public release · 9 projects in private Beta testing · 11 projects in translation, editing or technical development.
+**22 projects:** 1 complete public release · 1 additional patch ready for immediate release · 9 projects in private Beta testing · 11 projects in translation, editing or technical development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -33,6 +33,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Sengoku BASARA: Chronicle Heroes](https://github.com/wakabayashy/wakabayashy/blob/main/projects/sengoku-basara-chronicle-heroes-psp.md) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
 | [Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu](https://github.com/wakabayashy/wakabayashy/blob/main/projects/inazuma-eleven-1-2-3-3ds.md) | Nintendo 3DS | **Translation and editing in progress** — early development |
 | [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/wakabayashy/blob/main/projects/sakura-wars-gb2-gbc.md) | Game Boy Color | **Translation and editing in progress** — early development |
+| [Sengoku BASARA X](https://github.com/wakabayashy/wakabayashy/blob/main/projects/sengoku-basara-x-ps2.md) | PlayStation 2 | **English patch ready — immediate public release planned alongside announcement** |
 
 ---
 
@@ -305,14 +306,15 @@ Further progress updates and project information will be added as the work advan
 
 ## Newly Announced Projects — December 2026
 
-Six additional projects are now underway. All six are in early development, and no Beta or public release dates have been announced.
+Seven additional projects are now underway. Six are in early development; **Sengoku BASARA X is the exception: its English patch is ready and will be available immediately alongside the release announcement.**
 
 - **[Soukaigi — PlayStation (PS1)](projects/soukaigi-ps1.md):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Sengoku BASARA: Battle Heroes — PSP](projects/sengoku-basara-battle-heroes-psp.md):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Saint Seiya Omega: Ultimate Cosmo — PSP](projects/saint-seiya-omega-ultimate-cosmo-psp.md):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Sengoku BASARA: Chronicle Heroes — PSP](projects/sengoku-basara-chronicle-heroes-psp.md):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
-- **[Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS](projects/inazuma-eleven-1-2-3-3ds.md):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
+- **[Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS](projects/inazuma-eleven-1-2-3-3ds.md):** Port of the existing official English localization to the 3DS compilation; adaptation and technical integration are ongoing.
 - **[Sakura Wars GB2: Mission Thunderbolt — Game Boy Color](projects/sakura-wars-gb2-gbc.md):** Translation and editing are ongoing. The logo shown so far is only a preview and has not yet been integrated.
+- **[Sengoku BASARA X — PlayStation 2](projects/sengoku-basara-x-ps2.md):** English patch ready for immediate release alongside the announcement. The game has been extensively tested; players are welcome to report any additional bugs they find.
 
 These projects are all in progress. Please be patient; more screenshots and progress updates will follow.
 
@@ -342,6 +344,8 @@ When reporting an issue, please include a screenshot when possible, the location
 
 For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current nine-project Beta recruitment.
 
+**Sengoku BASARA X is not a Beta project:** its English patch will be available immediately with the release announcement. Players are welcome to report any additional bugs they encounter.
+
 ---
 
 ## GitHub
@@ -349,10 +353,11 @@ For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue trans
 - [RetroGameTalk — November 2026 project overview](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)
 - [Sakura Wars: In Hot Blood (PS2) — dedicated repository](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English)
 - [Sakura Wars V: Episode 0 (PS2) — dedicated repository](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English)
+- [Sengoku BASARA X (PS2) — project page](projects/sengoku-basara-x-ps2.md)
 
 **[Visit the wakabayashy GitHub profile](https://github.com/wakabayashy)** for the central project overview, available repositories and published releases.
 
-There are **21 active projects**. **15 have dedicated project repositories**; the six newly announced projects currently have individual project pages in this profile repository while their dedicated repositories are being prepared. Only publicly available releases are linked.
+There are **22 active projects**. **15 have dedicated project repositories**; the seven newly announced projects currently have individual project pages in this profile repository while their dedicated repositories are being prepared. Only publicly available releases are linked.
 
 ---
 
