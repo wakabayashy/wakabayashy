@@ -13,7 +13,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | Project | Platform | Current Status |
 | --- | --- | --- |
 | [Sakura Wars 1](https://github.com/wakabayashy/Sakura-Wars-1-Dreamcast-English-Translation) | Sega Dreamcast | **Private Beta Testing — access on request** |
-| [Sakura Taisen: Atsuki Chishio ni (Sakura Wars: In Hot Blood)](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English) | PlayStation 2 | **Menus/interface translation in progress** — awaiting Sakura Wars 1 Dreamcast Beta completion for dialogue port |
+| [Sakura Taisen: Atsuki Chishio ni (Sakura Wars: In Hot Blood)](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English) | PlayStation 2 | **Translation and Integration in Progress** — Dreamcast dialogue port underway |
 | [Sakura Wars 2](https://github.com/wakabayashy/Sakura-Wars-2-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | [Sakura Wars 3: Is Paris Burning?](https://github.com/wakabayashy/Sakura-Wars-3-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | [Sakura Wars 4](https://github.com/wakabayashy/Sakura-Wars-4-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
@@ -82,28 +82,21 @@ The current Beta phase focuses on dialogue and contextual corrections, text form
 
 ## 🌸 Sakura Taisen: Atsuki Chishio ni (Sakura Wars: In Hot Blood) — PlayStation 2
 
-**Status: Menus and interface translation in progress — story translation not yet ported**
+**Status: Translation and Integration in Progress — Dreamcast dialogue port underway**
 
 This is my English localization project for the PlayStation 2 remake of the first Sakura Wars, separate from the Dreamcast project.
 
-**Only the menus and interface have been worked on so far.** The first published screenshots illustrate this interface work. The story dialogue has not yet been ported.
-
-### Planned workflow
-
-1. Complete the Beta testing and corrections for **Sakura Wars 1 on Dreamcast**.
-2. Port the validated Dreamcast English translation to the PS2 remake, adapting it to this version's resources and presentation.
-3. Translate and edit the **new or PS2-exclusive passages** that are not covered by the Dreamcast translation.
-4. Test the combined localization on PS2 after integration.
+The project has moved beyond the initial menus and interface phase. I am now actively porting and adapting the English story dialogue from my Sakura Wars 1 Dreamcast translation to the PS2 remake, including LIPS choices. The work no longer awaits the completion of Dreamcast Beta testing.
 
 - **Platform:** PlayStation 2 (Japanese version)
-- **Current work:** Menus and interface translation
-- **Story/dialogue translation:** Awaiting finalized Dreamcast translation for porting
-- **Additional PS2 content:** New passages to be translated later
-- **Public Beta:** Not announced
+- **Menus and interface:** Already localized; further checks as needed
+- **Current work:** Story dialogue and LIPS port, adaptation and integration
+- **Additional PS2 content:** Translation and editing as needed
+- **Beta:** Not announced
 - **Public release:** Not announced
 - **Discord:** https://discord.gg/qf33SZmpn
-- [Detailed PS2 project page and translation-port roadmap](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English)
-- **Dedicated GitHub repository:** [Sakura Wars: In Hot Blood — PS2 English](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English)
+
+- [Dedicated GitHub repository](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English)
 
 ---
 
