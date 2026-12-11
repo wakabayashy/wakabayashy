@@ -12,21 +12,21 @@ This page is the central overview of my current projects. Statuses were updated 
 
 | Project | Platform | Current Status |
 | --- | --- | --- |
-| Sakura Wars 1 | Sega Dreamcast | **Beta testing in progress** — private access on request |
+| [Sakura Wars 1](https://github.com/wakabayashy/Sakura-Wars-1-Dreamcast-English-Translation) | Sega Dreamcast | **Beta testing in progress** — private access on request |
 | [Sakura Taisen: Atsuki Chishio ni (Sakura Wars: In Hot Blood)](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English) | PlayStation 2 | **Menus/interface translation in progress** — awaiting Sakura Wars 1 Dreamcast Beta completion for dialogue port |
-| Sakura Wars 2 | Sega Dreamcast | **Private Beta testing in progress** — access on request |
+| [Sakura Wars 2](https://github.com/wakabayashy/Sakura-Wars-2-Dreamcast-English) | Sega Dreamcast | **Private Beta testing in progress** — access on request |
 | [Sakura Wars 3: Is Paris Burning?](https://github.com/wakabayashy/Sakura-Wars-3-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
-| Sakura Wars 4 | Sega Dreamcast | **Beta testing in progress** — private access on request |
+| [Sakura Wars 4](https://github.com/wakabayashy/Sakura-Wars-4-Dreamcast-English) | Sega Dreamcast | **Beta testing in progress** — private access on request |
 | [Sakura Wars V: Episode 0 — Samurai Girl of the Wild West](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English) | PlayStation 2 | **English translation complete — private Beta testing in progress** |
-| Langrisser Millennium | Sega Dreamcast | **Beta testing in progress** — private access on request |
-| Langrisser Millennium WS: The Last Century | Bandai WonderSwan | **Complete — v1.0 released** |
-| Dragon Quest Heroes I & II | Nintendo Switch | **Beta testing in progress** — private access on request |
-| Cross Edge Dash | Xbox 360 | **Beta testing in progress** — private access on request |
-| Super Robot Wars XO | Xbox 360 | **Beta testing in progress** — private access on request |
-| Tengai Makyō: Ziria – Haruka Naru Jipang | Xbox 360 | **In development** — approximately 50% of dialogue translated |
-| Sengoku BASARA 4 Sumeragi | PlayStation 3 | **English script translated and integrated; editing and Beta preparation** |
-| Sengoku BASARA HD Collection | PlayStation 3 | **Translation and editing in progress** |
-| Hundred Swords | Sega Dreamcast | **Official PC English translation port — private Beta testing in progress** |
+| [Langrisser Millennium](https://github.com/wakabayashy/Langrisser-Millennium-English) | Sega Dreamcast | **Beta testing in progress** — private access on request |
+| [Langrisser Millennium WS: The Last Century](https://github.com/wakabayashy/Langrisser-Millennium-WS-English) | Bandai WonderSwan | **Complete — v1.0 released** |
+| [Dragon Quest Heroes I & II](https://github.com/wakabayashy/Dragon-Quest-Heroes-I-II-Switch-English) | Nintendo Switch | **Beta testing in progress** — private access on request |
+| [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English) | Xbox 360 | **Beta testing in progress** — private access on request |
+| [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English) | Xbox 360 | **Beta testing in progress** — private access on request |
+| [Tengai Makyō: Ziria – Haruka Naru Jipang](https://github.com/wakabayashy/Tengai-Makyo-Ziria-Xbox360-English) | Xbox 360 | **In development** — approximately 50% of dialogue translated |
+| [Sengoku BASARA 4 Sumeragi](https://github.com/wakabayashy/Sengoku-BASARA-4-Sumeragi-English) | PlayStation 3 | **English script translated and integrated; editing and Beta preparation** |
+| [Sengoku BASARA HD Collection](https://github.com/wakabayashy/Sengoku-BASARA-HD-Collection-English) | PlayStation 3 | **Translation and editing in progress** |
+| [Hundred Swords](https://github.com/wakabayashy/Hundred-Swords-Dreamcast-English) | Sega Dreamcast | **Official PC English translation port — private Beta testing in progress** |
 | [Soukaigi](https://github.com/wakabayashy/Soukaigi-PS1-English) | PlayStation (PS1) | **Translation and editing in progress** — early development |
 | [Sengoku BASARA: Battle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
 | [Saint Seiya Omega: Ultimate Cosmo](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English) | PlayStation Portable (PSP) | **Public Release Candidate — [RC 1.00 R091](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc)** |
