@@ -2,11 +2,11 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**25 projects:** 2 complete public releases · 1 public Release Candidate · 10 projects in Private Beta Testing · 12 projects in development.
+**25 projects:** 2 complete public releases · 1 public Release Candidate · 11 projects in Private Beta Testing · 11 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
-This page is the central overview of my current projects. Statuses were updated on **December 9, 2026**.
+This page is the central overview of my current projects. Statuses were updated on **December 11, 2026**.
 
 ## Project Status Overview
 
@@ -15,7 +15,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | Sakura Wars 1 | Sega Dreamcast | **Beta testing in progress** — private access on request |
 | [Sakura Taisen: Atsuki Chishio ni (Sakura Wars: In Hot Blood)](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English) | PlayStation 2 | **Menus/interface translation in progress** — awaiting Sakura Wars 1 Dreamcast Beta completion for dialogue port |
 | Sakura Wars 2 | Sega Dreamcast | **Private Beta testing in progress** — access on request |
-| Sakura Wars 3: Is Paris Burning? | Sega Dreamcast | **Early development — translation just started** |
+| [Sakura Wars 3: Is Paris Burning?](https://github.com/wakabayashy/Sakura-Wars-3-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | Sakura Wars 4 | Sega Dreamcast | **Beta testing in progress** — private access on request |
 | [Sakura Wars V: Episode 0 — Samurai Girl of the Wild West](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English) | PlayStation 2 | **English translation complete — private Beta testing in progress** |
 | Langrisser Millennium | Sega Dreamcast | **Beta testing in progress** — private access on request |
@@ -121,14 +121,15 @@ The current English Dreamcast build is now being tested in private Beta. Testing
 
 ## 🌸 Sakura Wars 3: Is Paris Burning? — Sega Dreamcast
 
-**Status: Early development — translation just started**
+**Status: Private Beta Testing**
 
-The English fan translation of Sakura Wars 3 (Sakura Taisen 3) for Dreamcast has just begun. Translation and technical work are in their early stages.
+The English fan translation of Sakura Wars 3 (Sakura Taisen 3) for Dreamcast has reached Private Beta Testing. The current Beta phase focuses on testing across all three discs, including story dialogue, LIPS choices, menus, battle interfaces, cutscene subtitles, text layout and game progression.
 
-The goal is a complete English translation of the game, including story dialogue, LIPS choices, menus, battle interfaces and system messages, while preserving the original visual presentation as much as possible.
+**Beta access:** Private, available on request through Discord. Testers are invited to report translation, graphical, timing and technical issues so that I can investigate and correct them before release.
 
 No public patch or estimated release date is currently available.
 
+- [RetroGameTalk project thread](https://retrogametalk.com/threads/sakura-wars-3-is-paris-burning-dreamcast-english-translation-project.75695/)
 - [GitHub repository](https://github.com/wakabayashy/Sakura-Wars-3-Dreamcast-English)
 
 ---
@@ -335,10 +336,11 @@ My Discord server is the central place for project updates, Beta testing, bug re
 
 **Discord:** https://discord.gg/qf33SZmpn
 
-The ten projects currently undergoing Private Beta Testing are:
+The eleven projects currently undergoing Private Beta Testing are:
 
 - Sakura Wars 1
 - Sakura Wars 2
+- Sakura Wars 3
 - Sakura Wars 4
 - Langrisser Millennium (Dreamcast)
 - Dragon Quest Heroes I & II
@@ -354,7 +356,7 @@ The ten projects currently undergoing Private Beta Testing are:
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
-For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current ten-project Beta recruitment.
+For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current eleven-project Beta recruitment.
 
 ---
 
