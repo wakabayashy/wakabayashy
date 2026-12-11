@@ -12,27 +12,27 @@ This page is the central overview of my current projects. Statuses were updated 
 
 | Project | Platform | Current Status |
 | --- | --- | --- |
-| [Sakura Wars 1](https://github.com/wakabayashy/Sakura-Wars-1-Dreamcast-English-Translation) | Sega Dreamcast | **Beta testing in progress** — private access on request |
+| [Sakura Wars 1](https://github.com/wakabayashy/Sakura-Wars-1-Dreamcast-English-Translation) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | [Sakura Taisen: Atsuki Chishio ni (Sakura Wars: In Hot Blood)](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English) | PlayStation 2 | **Menus/interface translation in progress** — awaiting Sakura Wars 1 Dreamcast Beta completion for dialogue port |
-| [Sakura Wars 2](https://github.com/wakabayashy/Sakura-Wars-2-Dreamcast-English) | Sega Dreamcast | **Private Beta testing in progress** — access on request |
+| [Sakura Wars 2](https://github.com/wakabayashy/Sakura-Wars-2-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | [Sakura Wars 3: Is Paris Burning?](https://github.com/wakabayashy/Sakura-Wars-3-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
-| [Sakura Wars 4](https://github.com/wakabayashy/Sakura-Wars-4-Dreamcast-English) | Sega Dreamcast | **Beta testing in progress** — private access on request |
-| [Sakura Wars V: Episode 0 — Samurai Girl of the Wild West](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English) | PlayStation 2 | **English translation complete — private Beta testing in progress** |
-| [Langrisser Millennium](https://github.com/wakabayashy/Langrisser-Millennium-English) | Sega Dreamcast | **Beta testing in progress** — private access on request |
+| [Sakura Wars 4](https://github.com/wakabayashy/Sakura-Wars-4-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
+| [Sakura Wars V: Episode 0 — Samurai Girl of the Wild West](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English) | PlayStation 2 | **Private Beta Testing — access on request** |
+| [Langrisser Millennium](https://github.com/wakabayashy/Langrisser-Millennium-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | [Langrisser Millennium WS: The Last Century](https://github.com/wakabayashy/Langrisser-Millennium-WS-English) | Bandai WonderSwan | **Complete — v1.0 released** |
-| [Dragon Quest Heroes I & II](https://github.com/wakabayashy/Dragon-Quest-Heroes-I-II-Switch-English) | Nintendo Switch | **Beta testing in progress** — private access on request |
-| [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English) | Xbox 360 | **Beta testing in progress** — private access on request |
-| [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English) | Xbox 360 | **Beta testing in progress** — private access on request |
+| [Dragon Quest Heroes I & II](https://github.com/wakabayashy/Dragon-Quest-Heroes-I-II-Switch-English) | Nintendo Switch | **Private Beta Testing — access on request** |
+| [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English) | Xbox 360 | **Private Beta Testing — access on request** |
+| [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English) | Xbox 360 | **Private Beta Testing — access on request** |
 | [Tengai Makyō: Ziria – Haruka Naru Jipang](https://github.com/wakabayashy/Tengai-Makyo-Ziria-Xbox360-English) | Xbox 360 | **In development** — approximately 50% of dialogue translated |
 | [Sengoku BASARA 4 Sumeragi](https://github.com/wakabayashy/Sengoku-BASARA-4-Sumeragi-English) | PlayStation 3 | **English script translated and integrated; editing and Beta preparation** |
 | [Sengoku BASARA HD Collection](https://github.com/wakabayashy/Sengoku-BASARA-HD-Collection-English) | PlayStation 3 | **Translation and editing in progress** |
-| [Hundred Swords](https://github.com/wakabayashy/Hundred-Swords-Dreamcast-English) | Sega Dreamcast | **Official PC English translation port — private Beta testing in progress** |
+| [Hundred Swords](https://github.com/wakabayashy/Hundred-Swords-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | [Soukaigi](https://github.com/wakabayashy/Soukaigi-PS1-English) | PlayStation (PS1) | **Translation and editing in progress** — early development |
 | [Sengoku BASARA: Battle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
 | [Saint Seiya Omega: Ultimate Cosmo](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English) | PlayStation Portable (PSP) | **Public Release Candidate — [RC 1.00 R091](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc)** |
 | [Sengoku BASARA: Chronicle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
 | [Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English) | Nintendo 3DS | **Official English localization port — early development** |
-| [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English) | Game Boy Color | **Translation complete — Private Beta Testing** |
+| [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English) | Game Boy Color | **Private Beta Testing — access on request** |
 | [Sengoku BASARA X](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English) | PlayStation 2 | **Complete — [v1.0 released](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0)** |
 | [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English) | Nintendo Switch | **Official PC English localization port — early development; Rebellion-exclusive content to be translated** |
 | [Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English) | PlayStation 2 | **English localization — early development** |
@@ -42,11 +42,11 @@ This page is the central overview of my current projects. Statuses were updated 
 
 ## 🗡️ Hundred Swords — Sega Dreamcast
 
-**Status: Official PC English translation port — private Beta testing in progress**
+**Status: Private Beta Testing — access on request**
 
 This project ports the existing **official English PC translation** of Hundred Swords to the Sega Dreamcast. It is an adaptation of the existing PC localization, not a new translation from Japanese.
 
-The official PC English text has been ported and adapted for the Dreamcast version. **Private Beta testing is now underway** to identify any remaining issues with text, fonts, interfaces and technical integration. No public patch or release is available yet.
+The official PC English text has been ported and adapted for the Dreamcast version. **Private Beta Testing is now underway** to identify any remaining issues with text, fonts, interfaces and technical integration. No public patch or release is available yet.
 
 - **Source:** Official English PC version
 - **Target:** Sega Dreamcast
@@ -57,7 +57,7 @@ The official PC English text has been ported and adapted for the Dreamcast versi
 
 ## 🌸 Sakura Wars 1 — Sega Dreamcast
 
-**Status: Translation complete — Beta testing in progress**
+**Status: Private Beta Testing — access on request**
 
 The English translation of the original Sakura Wars (Sakura Taisen) for Dreamcast has reached **100% of the text translation**. The project is now being tested by Beta testers.
 
@@ -109,11 +109,11 @@ This is my English localization project for the PlayStation 2 remake of the firs
 
 ## 🌸 Sakura Wars 2 — Sega Dreamcast
 
-**Status: Private Beta testing in progress**
+**Status: Private Beta Testing — access on request**
 
 The current English Dreamcast build is now being tested in private Beta. Testing and feedback focus on story dialogue, LIPS choices, menus, visual presentation, text layout and potential progression or technical issues.
 
-**Beta access:** Private, on request via Discord. No public release has been announced.
+**Beta access:** Private, available on request through Discord. No public release has been announced.
 
 - [GitHub repository](https://github.com/wakabayashy/Sakura-Wars-2-Dreamcast-English)
 
@@ -121,7 +121,7 @@ The current English Dreamcast build is now being tested in private Beta. Testing
 
 ## 🌸 Sakura Wars 3: Is Paris Burning? — Sega Dreamcast
 
-**Status: Private Beta Testing**
+**Status: Private Beta Testing — access on request**
 
 The English fan translation of Sakura Wars 3 (Sakura Taisen 3) for Dreamcast has reached Private Beta Testing. The current Beta phase focuses on testing across all three discs, including story dialogue, LIPS choices, menus, battle interfaces, cutscene subtitles, text layout and game progression.
 
@@ -136,7 +136,7 @@ No public patch or estimated release date is currently available.
 
 ## 🌸 Sakura Wars 4 — Sega Dreamcast
 
-**Status: Beta testing in progress**
+**Status: Private Beta Testing — access on request**
 
 The English translation project for Sakura Wars 4 is currently undergoing Beta testing. Testers are checking the game and reporting issues so that remaining corrections can be addressed.
 
@@ -148,17 +148,17 @@ The English translation project for Sakura Wars 4 is currently undergoing Beta t
 
 ## 🌸 Sakura Wars V: Episode 0 — Samurai Girl of the Wild West — PlayStation 2
 
-**Status: English translation and integration complete — private Beta testing in progress**
+**Status: Private Beta Testing — access on request**
 
 *Sakura Taisen V Episode 0: Kouya no Samurai Musume* is a PlayStation 2 action-adventure prequel to *Sakura Wars: So Long, My Love*, starring Gemini Sunrise and her horse Rally.
 
-The English translation and technical integration are now undergoing private Beta testing. The completed work covers story dialogue, character exchanges, LIPS choices, menus, interfaces, logo and other graphics, tutorials and presentation text, including movie-related and credits resources.
+The English translation and technical integration are now undergoing Private Beta Testing. The completed work covers story dialogue, character exchanges, LIPS choices, menus, interfaces, logo and other graphics, tutorials and presentation text, including movie-related and credits resources.
 
 **Translation is complete, but the patch has not yet been approved by a full Beta playthrough.** The current Beta focuses on testing in PCSX2 for text overflow, cutscenes and voice timing, remaining Japanese, game progression and technical problems. Fixes may still be necessary.
 
 - **Platform:** PlayStation 2 (Japanese release)
 - **Game:** Sakura Taisen V Episode 0: Kouya no Samurai Musume
-- **Patch status:** Cumulative English build in private Beta testing
+- **Patch status:** Cumulative English build in Private Beta Testing
 - **Beta access:** Private, coordinated through Discord; request access from wakabayashy
 - **Public release:** Not announced
 - [Detailed GitHub project page](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English)
@@ -167,7 +167,7 @@ The English translation and technical integration are now undergoing private Bet
 
 ## ⚔️ Langrisser Millennium — Sega Dreamcast
 
-**Status: Beta testing in progress**
+**Status: Private Beta Testing — access on request**
 
 The English translation has reached public Beta builds, and further gameplay and hardware testing is ongoing.
 
@@ -180,7 +180,7 @@ Build 63 is a hardware compatibility test; Build 62 remains the recommended vers
 
 The current Beta testing work focuses on finding remaining untranslated text, translation and context problems, graphical issues, line wrapping, event problems, crashes, freezes and hardware-specific issues.
 
-**Beta access:** Private testing is also coordinated through Discord. Contact me to request access; I can authorize testers individually.
+**Beta access:** Private, available on request through Discord. Contact me to request access; I can authorize testers individually.
 
 - [GitHub repository](https://github.com/wakabayashy/Langrisser-Millennium-English)
 - [Build 62 — Standard Beta 1 Hotfix](https://github.com/wakabayashy/Langrisser-Millennium-English/releases/tag/beta1-build62)
@@ -214,7 +214,7 @@ This was a collaborative project. Special thanks to Cloogr, Last_Seraph and alta
 
 ## 🗡️ Dragon Quest Heroes I & II — Nintendo Switch
 
-**Status: Beta testing in progress**
+**Status: Private Beta Testing — access on request**
 
 The project brings the official English PS4 localization to the Nintendo Switch versions, with additional content translation where needed.
 
@@ -228,13 +228,13 @@ The current Beta is being tested by players. Feedback is used to identify transl
 
 ## 🎮 Cross Edge Dash — Xbox 360
 
-**Status: Private Beta testing in progress**
+**Status: Private Beta Testing — access on request**
 
 The English translation of Cross Edge Dash uses the **official English PS3 localization** for the original content shared with Cross Edge.
 
 Additional Japanese content exclusive to the Xbox 360 version is translated separately using AI assistance. The aim is to preserve the official localization wherever it already exists while making the Xbox 360-exclusive material accessible in English.
 
-The project is undergoing private Beta testing. Feedback is needed on the main story, dialogue, events, menus, battles, equipment, Coliseum mode, Xbox 360-exclusive content and any remaining technical or text issues.
+The project is undergoing Private Beta Testing. Feedback is needed on the main story, dialogue, events, menus, battles, equipment, Coliseum mode, Xbox 360-exclusive content and any remaining technical or text issues.
 
 **Beta access:** Private, available on request through Discord. Contact me to request access; I can authorize testers individually.
 
@@ -245,7 +245,7 @@ The project is undergoing private Beta testing. Feedback is needed on the main s
 
 ## 🤖 Super Robot Wars XO — Xbox 360
 
-**Status: Beta testing in progress**
+**Status: Private Beta Testing — access on request**
 
 The AI-assisted English translation project is currently undergoing Beta testing.
 
