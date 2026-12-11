@@ -1,8 +1,8 @@
 # Saint Seiya Omega: Ultimate Cosmo — PSP English Translation
 
-> **Status: Release candidate withdrawn — stability fixes in progress.**
+> **Status: Corrected RC 1.00 (R091) prepared for public re-release.**
 
-The RC 1.00 release candidate has been withdrawn following a serious crash. Stability fixes and additional testing are in progress. Please do not use or redistribute the withdrawn build.
+The earlier RC 1.00 remains withdrawn. Corrected revision R091 addresses the intermittent startup freeze, with the correction confirmed in the project author's local in-game testing. Public re-release is pending. Full playthrough testing and independent BPS application verification remain necessary. Please do not use or redistribute the earlier build.
 
 Follow the [dedicated GitHub repository](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English) for further project updates.
 
