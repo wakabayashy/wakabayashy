@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**25 projects:** 2 complete public releases · 1 public Release Candidate · 11 projects in Private Beta Testing · 11 projects in development.
+**25 projects:** 3 public releases · 11 projects in Private Beta Testing · 11 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
