@@ -1,16 +1,16 @@
 # Sakura Wars GB2: Mission Thunderbolt — Game Boy Color English Translation
 
-> **Status: Finalization in progress — coming very soon.**
+> **Status: English translation complete — Private Beta Testing.**
 
 An English localization project for **Sakura Wars GB2: Mission Thunderbolt** on Game Boy Color.
 
-The English translation is in the finalization phase. A release is expected very soon, with no exact date announced. The previously shown logo was a design preview.
+The English translation is complete. V101 RC2 is ready for private Beta testing, but full playthrough testing and corrections remain necessary before a public release.
 
 - **Platform:** Nintendo Game Boy Color
-- **Current status:** Finalization in progress
-- **Logo shown previously:** Design preview
-- **Beta testing:** Not announced
-- **Public release:** Expected very soon
+- **Current status:** Translation complete
+- **Private Beta build:** V101 RC2 (IPS)
+- **Beta testing:** Private access on request through Discord
+- **Public release:** Not yet available; no release date announced
 
 Follow the [dedicated GitHub repository](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English) for the current project information.
 
