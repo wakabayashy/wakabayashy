@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**27 projects:** 6 public releases · 10 projects in Private Beta Testing · 11 projects in development.
+**27 projects:** 6 public releases · 11 projects in Private Beta Testing · 10 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -34,7 +34,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English) | Nintendo 3DS | **Official English localization port — early development** |
 | [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English) | Game Boy Color | **Public Release — [RC1 (V101 RC2 build)](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1)** |
 | [Sengoku BASARA X](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English) | PlayStation 2 | **Complete — [v1.0 released](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0)** |
-| [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English) | Nintendo Switch | **Official PC English localization port — early development; Rebellion-exclusive content to be translated** |
+| [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English) | Nintendo Switch | **Private Beta Testing — access on request** |
 | [Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English) | PlayStation 2 | **English localization — early development** |
 | [Captain Tsubasa: Challenge of the Golden Generation](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English) | Nintendo GameCube | **English localization — early development** |
 | [Captain Tsubasa J](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English) | Super Nintendo (SNES) | **Public Release — [RC1](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1)** |
@@ -305,7 +305,7 @@ Further progress updates and project information will be added as the work advan
 
 ## Newly Announced Projects — December 2026
 
-Nine new projects were announced in December. **Seven remain in early development, and Sakura Wars GB2 and Saint Seiya Omega: Ultimate Cosmo are now available as public Release Candidates.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
+Nine new projects were announced in December. **Six remain in early development; BLADE ARCUS Rebellion from Shining has entered Private Beta Testing, and Sakura Wars GB2 and Saint Seiya Omega: Ultimate Cosmo are available as public Release Candidates.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
 
 - **[Soukaigi — PlayStation (PS1)](https://github.com/wakabayashy/Soukaigi-PS1-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Sengoku BASARA: Battle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
@@ -313,7 +313,7 @@ Nine new projects were announced in December. **Seven remain in early developmen
 - **[Sengoku BASARA: Chronicle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English):** Port of the official English translations from the individual Western releases of the games (Europe and North America, as applicable) to the Japanese 3DS compilation; adaptation and integration are ongoing.
 - **[Sakura Wars GB2: Mission Thunderbolt — Game Boy Color](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English):** English translation complete. [Public RC1 (V101 RC2 build)](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1) is available. Automated emulator QA performed; full human playthroughs and feedback are welcome. [RetroGameTalk release thread](https://retrogametalk.com/threads/release-sakura-wars-gb2-gbc-english-rc1.81201/).
-- **[BLADE ARCUS Rebellion from Shining — Nintendo Switch](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English):** Port of the official English localization from the earlier PC game *Blade Arcus from Shining: Battle Arena* (2016). Shared content will use the existing official English text; new and changed content exclusive to Rebellion will be translated and integrated separately. Early development; no Beta or release date announced.
+- **[BLADE ARCUS Rebellion from Shining — Nintendo Switch](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English):** Port of the official English localization from the earlier PC game *Blade Arcus from Shining: Battle Arena* (2016), with new and changed Rebellion-exclusive content translated separately. **Private Beta Testing — access on request through Discord.** Testing covers localization accuracy, integration, text layout and technical compatibility.
 - **[Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden — PlayStation 2](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English):** New English localization project for the Japanese PS2 version of the 2D fighting game developed by Arc System Works and published by SEGA in 2007. Early development; no Beta or release date announced.
 - **[Captain Tsubasa: Challenge of the Golden Generation — Nintendo GameCube](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English):** New English localization project for the Japanese game *Captain Tsubasa: Ōgon Sedai no Chōsen* (2002). Initial localized title screen and main menu shown in-game. Early development; no Beta or release date announced.
 
@@ -327,7 +327,7 @@ For these three new RCs, all playthrough testing so far was performed by ChatGPT
 
 - **[Sengoku BASARA X — PlayStation 2](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English):** Complete English patch, [v1.0 publicly released on December 9, 2026](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0). The game has been extensively tested. The localization includes the title screen, menus, character and stage selection, move displays, battle interface, gallery and opening subtitles. Players are welcome to report any remaining bugs.
 
-Please be patient with the seven early-development projects. Sakura Wars GB2, Saint Seiya Omega: Ultimate Cosmo and both Captain Tsubasa J translations are available as public Release Candidates. Sengoku BASARA X v1.0 is available now.
+Please be patient with the six early-development projects. Sakura Wars GB2, Saint Seiya Omega: Ultimate Cosmo and both Captain Tsubasa J translations are available as public Release Candidates. Sengoku BASARA X v1.0 is available now.
 
 ---
 
@@ -337,7 +337,7 @@ My Discord server is the central place for project updates, Beta testing, bug re
 
 **Discord:** https://discord.gg/qf33SZmpn
 
-The ten projects currently undergoing Private Beta Testing are:
+The eleven projects currently undergoing Private Beta Testing are:
 
 - Sakura Wars 1
 - Sakura Wars 2
@@ -349,6 +349,7 @@ The ten projects currently undergoing Private Beta Testing are:
 - Super Robot Wars XO
 - Sakura Wars V: Episode 0 (PlayStation 2)
 - Hundred Swords (Dreamcast)
+- BLADE ARCUS Rebellion from Shining (Nintendo Switch)
 
 **Beta access for these projects is private and available on request through Discord.** Contact me directly; I can authorize access for interested testers.
 
@@ -356,7 +357,7 @@ The ten projects currently undergoing Private Beta Testing are:
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
-For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current ten-project Beta recruitment.
+For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current eleven-project Beta recruitment.
 
 ---
 
