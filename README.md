@@ -2,11 +2,11 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**27 projects:** 7 public releases · 11 projects in Private Beta Testing · 9 projects in development.
+**27 projects:** 7 public releases · 12 projects in Private Beta Testing · 8 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
-This page is the central overview of my current projects. Statuses were updated on **December 13, 2026**.
+This page is the central overview of my current projects. Statuses were updated on **December 15, 2026**.
 
 ## Project Status Overview
 
@@ -24,7 +24,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English) | Xbox 360 | **Private Beta Testing — access on request** |
 | [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English) | Xbox 360 | **Private Beta Testing — access on request** |
 | [Tengai Makyō: Ziria – Haruka Naru Jipang](https://github.com/wakabayashy/Tengai-Makyo-Ziria-Xbox360-English) | Xbox 360 | **In development** — approximately 50% of dialogue translated |
-| [Sengoku BASARA 4 Sumeragi](https://github.com/wakabayashy/Sengoku-BASARA-4-Sumeragi-English) | PlayStation 3 | **English script translated and integrated; editing and Beta preparation** |
+| [Sengoku BASARA 4 Sumeragi](https://github.com/wakabayashy/Sengoku-BASARA-4-Sumeragi-English) | PlayStation 3 | **Private Beta Testing — access on request** |
 | [Sengoku BASARA HD Collection](https://github.com/wakabayashy/Sengoku-BASARA-HD-Collection-English) | PlayStation 3 | **Translation and editing in progress** |
 | [Hundred Swords](https://github.com/wakabayashy/Hundred-Swords-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | [Soukaigi](https://github.com/wakabayashy/Soukaigi-PS1-English) | PlayStation (PS1) | **Translation and editing in progress** — early development |
@@ -283,9 +283,9 @@ We expect to look for Beta testers once the dialogue translation reaches 100%. M
 
 ## ⚔️ Sengoku BASARA 4 Sumeragi — PlayStation 3
 
-**Status: Translation and editing in progress**
+**Status: Private Beta Testing — access on request**
 
-The English script has been translated and integrated into Sengoku BASARA 4 Sumeragi on PlayStation 3. Editing, visual corrections and Beta testing preparation continue; no public Beta is available yet.
+The English script has been translated and integrated into Sengoku BASARA 4 Sumeragi on PlayStation 3. The project has entered Private Beta Testing. Access is available on request through Discord. Testing covers dialogue, menus, graphical presentation, gameplay progression and technical compatibility. No public patch or release date has been announced.
 
 - [GitHub repository](https://github.com/wakabayashy/Sengoku-BASARA-4-Sumeragi-English)
 
@@ -338,7 +338,7 @@ My Discord server is the central place for project updates, Beta testing, bug re
 
 **Discord:** https://discord.gg/qf33SZmpn
 
-The eleven projects currently undergoing Private Beta Testing are:
+The twelve projects currently undergoing Private Beta Testing are:
 
 - Sakura Wars 1
 - Sakura Wars 2
@@ -351,6 +351,7 @@ The eleven projects currently undergoing Private Beta Testing are:
 - Sakura Wars V: Episode 0 (PlayStation 2)
 - Hundred Swords (Dreamcast)
 - BLADE ARCUS Rebellion from Shining (Nintendo Switch)
+- Sengoku BASARA 4 Sumeragi (PlayStation 3)
 
 **Beta access for these projects is private and available on request through Discord.** Contact me directly; I can authorize access for interested testers.
 
@@ -358,7 +359,7 @@ The eleven projects currently undergoing Private Beta Testing are:
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
-For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current eleven-project Beta recruitment.
+For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current twelve-project Beta recruitment.
 
 ---
 
