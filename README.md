@@ -96,7 +96,7 @@ The project has moved beyond the initial menus and interface phase. I am now act
 - **Additional PS2 content:** Translation and editing as needed
 - **Beta:** Not announced
 - **Public release:** Not announced
-- **Discord:** https://discord.gg/qf33SZmpn
+- **Discord:** https://discord.gg/BF7cZzXt3U
 
 - [Dedicated GitHub repository](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English)
 
@@ -336,7 +336,7 @@ Please be patient with the five early-development projects. Sakura Wars GB2, Sai
 
 My Discord server is the central place for project updates, Beta testing, bug reports, screenshots and discussions.
 
-**Discord:** https://discord.gg/qf33SZmpn
+**Discord:** https://discord.gg/BF7cZzXt3U
 
 The twelve projects currently undergoing Private Beta Testing are:
 
