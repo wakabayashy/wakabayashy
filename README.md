@@ -19,7 +19,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Sakura Wars 4](https://github.com/wakabayashy/Sakura-Wars-4-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | [Sakura Wars V: Episode 0 — Samurai Girl of the Wild West](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English) | PlayStation 2 | **Private Beta Testing — access on request** |
 | [Langrisser Millennium](https://github.com/wakabayashy/Langrisser-Millennium-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
-| [Langrisser Millennium WS: The Last Century](https://github.com/wakabayashy/Langrisser-Millennium-WS-English) | Bandai WonderSwan | **Complete — v1.0 released** |
+| [Langrisser Millennium WS: The Last Century](https://github.com/wakabayashy/Langrisser-Millennium-WS-English) | Bandai WonderSwan | **Complete — [v1.0](https://github.com/wakabayashy/Langrisser-Millennium-WS-English/releases/tag/v1.0)** |
 | [Dragon Quest Heroes I & II](https://github.com/wakabayashy/Dragon-Quest-Heroes-I-II-Switch-English) | Nintendo Switch | **Private Beta Testing — access on request** |
 | [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English) | Xbox 360 | **Private Beta Testing — access on request** |
 | [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English) | Xbox 360 | **Private Beta Testing — access on request** |
@@ -28,10 +28,10 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Sengoku BASARA HD Collection](https://github.com/wakabayashy/Sengoku-BASARA-HD-Collection-English) | PlayStation 3 | **Translation and editing in progress** |
 | [Hundred Swords](https://github.com/wakabayashy/Hundred-Swords-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | [Sengoku BASARA: Battle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
-| [Saint Seiya Omega: Ultimate Cosmo](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English) | PlayStation Portable (PSP) | **Public Release Candidate — [RC 1.00 R091](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc)** |
+| [Saint Seiya Omega: Ultimate Cosmo](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English) | PlayStation Portable (PSP) | **Public Release — [RC1.00 R091](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc)** |
 | [Sengoku BASARA: Chronicle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
 | [Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English) | Nintendo 3DS | **Official English localization port — early development** |
-| [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English) | Game Boy Color | **Public Release — [RC1 (V101 RC2 build)](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1)** |
+| [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English) | Game Boy Color | **Public Release — [RC1](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1) (V101 RC2 build)** |
 | [Sengoku BASARA X](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English) | PlayStation 2 | **Complete — [v1.0 released](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0)** |
 | [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English) | Nintendo Switch | **Private Beta Testing — access on request** |
 | [Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English) | PlayStation 2 | **Public Release — [RC1](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English/releases/tag/v1.0-rc1)** |
