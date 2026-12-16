@@ -2,11 +2,11 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**27 projects:** 7 public releases · 12 projects in Private Beta Testing · 8 projects in development.
+**27 projects:** 7 public releases · 13 projects in Private Beta Testing · 7 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
-This page is the central overview of my current projects. Statuses were updated on **December 15, 2026**.
+This page is the central overview of my current projects. Statuses were updated on **December 16, 2026**.
 
 ## Project Status Overview
 
@@ -35,7 +35,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English) | Game Boy Color | **Public Release — [RC1 (V101 RC2 build)](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1)** |
 | [Sengoku BASARA X](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English) | PlayStation 2 | **Complete — [v1.0 released](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0)** |
 | [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English) | Nintendo Switch | **Private Beta Testing — access on request** |
-| [Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English) | PlayStation 2 | **English localization — early development** |
+| [Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English) | PlayStation 2 | **Private Beta Testing — access on request** |
 | [Captain Tsubasa: Challenge of the Golden Generation](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English) | Nintendo GameCube | **Public Release Candidate — RC1** |
 | [Captain Tsubasa J](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English) | Super Nintendo (SNES) | **Public Release — [RC1](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1)** |
 | [Captain Tsubasa J: Challenge for the National Title](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English) | Game Boy (GB) | **Public Release — [RC1](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English/releases/tag/v1.0-rc1)** |
@@ -314,7 +314,7 @@ Nine new projects were announced in December. **Six remain in early development;
 - **[Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English):** Port of the official English translations from the individual Western releases of the games (Europe and North America, as applicable) to the Japanese 3DS compilation; adaptation and integration are ongoing.
 - **[Sakura Wars GB2: Mission Thunderbolt — Game Boy Color](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English):** English translation complete. [Public RC1 (V101 RC2 build)](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1) is available. Automated emulator QA performed; full human playthroughs and feedback are welcome. [RetroGameTalk release thread](https://retrogametalk.com/threads/release-sakura-wars-gb2-gbc-english-rc1.81201/).
 - **[BLADE ARCUS Rebellion from Shining — Nintendo Switch](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English):** Port of the official English localization from the earlier PC game *Blade Arcus from Shining: Battle Arena* (2016), with new and changed Rebellion-exclusive content translated separately. **Private Beta Testing — access on request through Discord.** Testing covers localization accuracy, integration, text layout and technical compatibility.
-- **[Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden — PlayStation 2](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English):** New English localization project for the Japanese PS2 version of the 2D fighting game developed by Arc System Works and published by SEGA in 2007. Early development; no Beta or release date announced.
+- **[Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden — PlayStation 2](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English):** English localization of the Japanese PS2 fighting game. Beta 1 (R50) includes cumulative R26 corrections and narrator subtitles. Private Beta Testing — access on request; no public release date announced.
 
 
 ## Latest Public Releases — December 2026
@@ -338,7 +338,7 @@ My Discord server is the central place for project updates, Beta testing, bug re
 
 **Discord:** https://discord.gg/BF7cZzXt3U
 
-The twelve projects currently undergoing Private Beta Testing are:
+The thirteen projects currently undergoing Private Beta Testing are:
 
 - Sakura Wars 1
 - Sakura Wars 2
@@ -352,6 +352,7 @@ The twelve projects currently undergoing Private Beta Testing are:
 - Hundred Swords (Dreamcast)
 - BLADE ARCUS Rebellion from Shining (Nintendo Switch)
 - Sengoku BASARA 4 Sumeragi (PlayStation 3)
+- Hokuto no Ken (PlayStation 2)
 
 **Beta access for these projects is private and available on request through Discord.** Contact me directly; I can authorize access for interested testers.
 
@@ -359,7 +360,7 @@ The twelve projects currently undergoing Private Beta Testing are:
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
-For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current twelve-project Beta recruitment.
+For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current thirteen-project Beta recruitment.
 
 ---
 
