@@ -19,7 +19,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Sakura Wars 4](https://github.com/wakabayashy/Sakura-Wars-4-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
 | [Sakura Wars V: Episode 0 — Samurai Girl of the Wild West](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English) | PlayStation 2 | **Private Beta Testing — access on request** |
 | [Langrisser Millennium](https://github.com/wakabayashy/Langrisser-Millennium-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
-| [Langrisser Millennium WS: The Last Century](https://github.com/wakabayashy/Langrisser-Millennium-WS-English) | Bandai WonderSwan | **Complete — [v1.0](https://github.com/wakabayashy/Langrisser-Millennium-WS-English/releases/tag/v1.0)** |
+| [Langrisser Millennium WS: The Last Century](https://github.com/wakabayashy/Langrisser-Millennium-WS-English) | Bandai WonderSwan | **Complete — [v1.0 released](https://github.com/wakabayashy/Langrisser-Millennium-WS-English/releases/tag/v1.0)** |
 | [Dragon Quest Heroes I & II](https://github.com/wakabayashy/Dragon-Quest-Heroes-I-II-Switch-English) | Nintendo Switch | **Private Beta Testing — access on request** |
 | [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English) | Xbox 360 | **Private Beta Testing — access on request** |
 | [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English) | Xbox 360 | **Private Beta Testing — access on request** |
