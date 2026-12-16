@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**27 projects:** 8 public releases · 12 projects in Private Beta Testing · 7 projects in development.
+**26 projects:** 8 public releases · 12 projects in Private Beta Testing · 7 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -27,7 +27,6 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Sengoku BASARA 4 Sumeragi](https://github.com/wakabayashy/Sengoku-BASARA-4-Sumeragi-English) | PlayStation 3 | **Private Beta Testing — access on request** |
 | [Sengoku BASARA HD Collection](https://github.com/wakabayashy/Sengoku-BASARA-HD-Collection-English) | PlayStation 3 | **Translation and editing in progress** |
 | [Hundred Swords](https://github.com/wakabayashy/Hundred-Swords-Dreamcast-English) | Sega Dreamcast | **Private Beta Testing — access on request** |
-| [Soukaigi](https://github.com/wakabayashy/Soukaigi-PS1-English) | PlayStation (PS1) | **Translation and editing in progress** — early development |
 | [Sengoku BASARA: Battle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
 | [Saint Seiya Omega: Ultimate Cosmo](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English) | PlayStation Portable (PSP) | **Public Release Candidate — [RC 1.00 R091](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc)** |
 | [Sengoku BASARA: Chronicle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English) | PlayStation Portable (PSP) | **Translation and editing in progress** — early development |
@@ -307,7 +306,6 @@ Further progress updates and project information will be added as the work advan
 
 Nine new projects were announced in December. **Six remain in early development; BLADE ARCUS Rebellion from Shining has entered Private Beta Testing, and Sakura Wars GB2 and Saint Seiya Omega: Ultimate Cosmo are available as public Release Candidates.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
 
-- **[Soukaigi — PlayStation (PS1)](https://github.com/wakabayashy/Soukaigi-PS1-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Sengoku BASARA: Battle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Saint Seiya Omega: Ultimate Cosmo — PSP](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English):** The earlier RC 1.00 remains withdrawn. Corrected revision R091 includes a startup fix confirmed in the author's local testing, character-name and statistics display fixes, and English PSP game metadata. [Corrected RC 1.00 R091 is publicly available](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc); full playthrough testing remains necessary.
 - **[Sengoku BASARA: Chronicle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
@@ -369,7 +367,6 @@ For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue trans
 - [Sakura Wars: In Hot Blood (PS2)](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English)
 - [Sakura Wars V: Episode 0 (PS2)](https://github.com/wakabayashy/Sakura-Wars-V-Episode-0-PS2-English)
 - [Sengoku BASARA X (PS2)](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English) — [Download v1.0](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/download/v1.0/Sengoku_BASARA_X_English_v1.0.zip)
-- [Soukaigi (PS1)](https://github.com/wakabayashy/Soukaigi-PS1-English)
 - [Sengoku BASARA: Battle Heroes (PSP)](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English)
 - [Saint Seiya Omega: Ultimate Cosmo (PSP)](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English) — [Download RC 1.00 R091](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/download/v1.00-rc/Saint_Seiya_Omega_Ultimate_Cosmo_English_RC_1.00_R091.zip)
 - [Sengoku BASARA: Chronicle Heroes (PSP)](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English)
