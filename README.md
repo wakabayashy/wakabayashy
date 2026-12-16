@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**27 projects:** 7 public releases · 12 projects in Private Beta Testing · 8 projects in development.
+**27 projects:** 8 public releases · 12 projects in Private Beta Testing · 7 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -35,7 +35,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English) | Game Boy Color | **Public Release — [RC1 (V101 RC2 build)](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1)** |
 | [Sengoku BASARA X](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English) | PlayStation 2 | **Complete — [v1.0 released](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0)** |
 | [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English) | Nintendo Switch | **Private Beta Testing — access on request** |
-| [Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English) | PlayStation 2 | **Public RC1 — pending publication** |
+| [Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English) | PlayStation 2 | **Public Release Candidate — RC1** |
 | [Captain Tsubasa: Challenge of the Golden Generation](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English) | Nintendo GameCube | **Public Release Candidate — RC1** |
 | [Captain Tsubasa J](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English) | Super Nintendo (SNES) | **Public Release — [RC1](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1)** |
 | [Captain Tsubasa J: Challenge for the National Title](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English) | Game Boy (GB) | **Public Release — [RC1](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English/releases/tag/v1.0-rc1)** |
@@ -314,7 +314,7 @@ Nine new projects were announced in December. **Six remain in early development;
 - **[Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English):** Port of the official English translations from the individual Western releases of the games (Europe and North America, as applicable) to the Japanese 3DS compilation; adaptation and integration are ongoing.
 - **[Sakura Wars GB2: Mission Thunderbolt — Game Boy Color](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English):** English translation complete. [Public RC1 (V101 RC2 build)](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1) is available. Automated emulator QA performed; full human playthroughs and feedback are welcome. [RetroGameTalk release thread](https://retrogametalk.com/threads/release-sakura-wars-gb2-gbc-english-rc1.81201/).
 - **[BLADE ARCUS Rebellion from Shining — Nintendo Switch](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English):** Port of the official English localization from the earlier PC game *Blade Arcus from Shining: Battle Arena* (2016), with new and changed Rebellion-exclusive content translated separately. **Private Beta Testing — access on request through Discord.** Testing covers localization accuracy, integration, text layout and technical compatibility.
-- **[Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden — PlayStation 2](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English):** English localization of the Japanese PS2 fighting game. RC1 (R50) includes cumulative R26 corrections and narrator subtitles. Public release pending upload.
+- **[Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden — PlayStation 2](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English):** English localization of the Japanese PS2 fighting game. RC1 (R50) includes cumulative R26 corrections and narrator subtitles. [Public RC1 download](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English/releases/tag/v1.0-rc1).
 
 
 ## Latest Public Releases — December 2026
