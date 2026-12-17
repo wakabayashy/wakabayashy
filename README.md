@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**26 projects:** 8 public releases · 12 projects in Private Beta Testing · 7 projects in development.
+**25 projects:** 8 public releases · 12 projects in Private Beta Testing · 7 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -30,7 +30,6 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Sengoku BASARA: Battle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English)                            | PlayStation Portable (PSP) | **Translation and editing in progress** — early development                                                                           |
 | [Saint Seiya Omega: Ultimate Cosmo](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English)                    | PlayStation Portable (PSP) | **Public Release — [Download](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc)** |
 | [Sengoku BASARA: Chronicle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English)                      | PlayStation Portable (PSP) | **Translation and editing in progress** — early development                                                                           |
-| [Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English)                      | Nintendo 3DS               | **Official English localization port — early development**                                                                            |
 | [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English)                                  | Game Boy Color             | **Public Release — [Download](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1)**         |
 | [Sengoku BASARA X](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English)                                                     | PlayStation 2              | **Public Release — [Download](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0)**                         |
 | [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English)                           | Nintendo Switch            | **Private Beta Testing — access on request**                                                                                          |
