@@ -2,11 +2,11 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**25 projects:** 8 public releases · 12 projects in Private Beta Testing · 7 projects in development.
+**25 projects:** 8 public releases · 12 projects in Private Beta Testing · 5 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
-This page is the central overview of my current projects. Statuses were updated on **December 16, 2026**.
+This page is the central overview of my current projects. Statuses were updated on **December 22, 2026**.
 
 ## Project Status Overview
 
@@ -25,9 +25,9 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English)                                                   | Xbox 360                   | **Private Beta Testing — access on request**                                                                                          |
 | [Tengai Makyō: Ziria – Haruka Naru Jipang](https://github.com/wakabayashy/Tengai-Makyo-Ziria-Xbox360-English)                       | Xbox 360                   | **In development** — approximately 50% of dialogue translated                                                                         |
 | [Sengoku BASARA 4 Sumeragi](https://github.com/wakabayashy/Sengoku-BASARA-4-Sumeragi-English)                                       | PlayStation 3              | **Private Beta Testing — access on request**                                                                                          |
-| [Sengoku BASARA HD Collection](https://github.com/wakabayashy/Sengoku-BASARA-HD-Collection-English)                                 | PlayStation 3              | **Translation and editing in progress**                                                                                               |
+| [Sengoku BASARA HD Collection](https://github.com/wakabayashy/Sengoku-BASARA-HD-Collection-English)                                 | PlayStation 3              | **Finalization in progress** — translation, editing and in-game graphics complete; opening movies in progress                                                                                               |
 | [Hundred Swords](https://github.com/wakabayashy/Hundred-Swords-Dreamcast-English)                                                   | Sega Dreamcast             | **Private Beta Testing — access on request**                                                                                          |
-| [Sengoku BASARA: Battle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English)                            | PlayStation Portable (PSP) | **Translation and editing in progress** — early development                                                                           |
+| [Sengoku BASARA: Battle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English)                            | PlayStation Portable (PSP) | **Development nearing completion** — Beta testing coming soon                                                                           |
 | [Saint Seiya Omega: Ultimate Cosmo](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English)                    | PlayStation Portable (PSP) | **Public Release — [Download](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc)** |
 | [Sengoku BASARA: Chronicle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English)                      | PlayStation Portable (PSP) | **Translation and editing in progress** — early development                                                                           |
 | [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English)                                  | Game Boy Color             | **Public Release — [Download](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1)**         |
@@ -291,11 +291,9 @@ The English script has been translated and integrated into Sengoku BASARA 4 Sume
 
 ## ⚔️ Sengoku BASARA HD Collection — PlayStation 3
 
-**Status: Translation and editing in progress**
+**Status: Finalization in progress**
 
-The English translation and editing work for Sengoku BASARA HD Collection on PlayStation 3 is ongoing.
-
-Further progress updates and project information will be added as the work advances.
+Translation, editing and in-game graphical localization are complete for all three games. Current work focuses on opening movie localization, including English song subtitles, localized logos and graphical elements. Final integration and quality control will precede Beta testing.
 
 - [GitHub repository](https://github.com/wakabayashy/Sengoku-BASARA-HD-Collection-English)
 
@@ -303,9 +301,9 @@ Further progress updates and project information will be added as the work advan
 
 ## Newly Announced Projects — December 2026
 
-Nine new projects were announced in December. **Six remain in early development; BLADE ARCUS Rebellion from Shining has entered Private Beta Testing, and Sakura Wars GB2 and Saint Seiya Omega: Ultimate Cosmo are available as public Release Candidates.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
+Nine new projects were announced in December. **Several remain in development; BLADE ARCUS Rebellion from Shining has entered Private Beta Testing, and Sakura Wars GB2 and Saint Seiya Omega: Ultimate Cosmo are available as public Release Candidates.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
 
-- **[Sengoku BASARA: Battle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
+- **[Sengoku BASARA: Battle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English):** Development is nearing completion; Beta testing is coming soon.
 - **[Saint Seiya Omega: Ultimate Cosmo — PSP](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English):** The earlier RC 1.00 remains withdrawn. Corrected revision R091 includes a startup fix confirmed in the author's local testing, character-name and statistics display fixes, and English PSP game metadata. [Corrected RC 1.00 R091 is publicly available](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc); full playthrough testing remains necessary.
 - **[Sengoku BASARA: Chronicle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English):** Port of the official English translations from the individual Western releases of the games (Europe and North America, as applicable) to the Japanese 3DS compilation; adaptation and integration are ongoing.
@@ -325,7 +323,7 @@ For these three new RCs, all playthrough testing so far was performed by ChatGPT
 - **[Sengoku BASARA X — PlayStation 2](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English):** Complete English patch, [v1.0 publicly released on December 9, 2026](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0). The game has been extensively tested. The localization includes the title screen, menus, character and stage selection, move displays, battle interface, gallery and opening subtitles. Players are welcome to report any remaining bugs.
 - **[Captain Tsubasa: Challenge of the Golden Generation — Nintendo GameCube](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English):** [Public English RC1 is available](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/tag/v1.0-rc1). The Windows installer applies the localization to the user's own clean Japanese ISO (GKTJA4) and creates a separate English ISO; the original is not modified. No complete human playthrough has been performed yet. Player feedback and bug reports are welcome.
 
-Please be patient with the five early-development projects. Sakura Wars GB2, Saint Seiya Omega: Ultimate Cosmo and both Captain Tsubasa J translations are available as public Release Candidates. Sengoku BASARA X v1.0 is available now.
+Please be patient with the projects still in development. Sakura Wars GB2, Saint Seiya Omega: Ultimate Cosmo and both Captain Tsubasa J translations are available as public Release Candidates. Sengoku BASARA X v1.0 is available now.
 
 ---
 
@@ -379,7 +377,7 @@ For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue trans
 
 **[Visit the wakabayashy GitHub profile](https://github.com/wakabayashy)** for the central project overview, available repositories and published releases.
 
-There are **27 projects**, all with dedicated project repositories. The profile repository retains additional project notes and the central overview. Only publicly available releases are linked.
+There are **25 projects** in the main project overview. The profile repository retains additional project notes and the central overview. Only publicly available releases are linked.
 
 ---
 
