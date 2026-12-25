@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**25 projects:** 9 public releases · 11 projects in Private Beta Testing · 5 projects in development.
+**25 projects:** 10 public releases · 10 projects in Private Beta Testing · 5 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -32,7 +32,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Sengoku BASARA: Chronicle Heroes](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English)                      | PlayStation Portable (PSP) | **Translation and editing in progress** — early development                                                                           |
 | [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English)                                  | Game Boy Color             | **Public Release — [Download](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1)**         |
 | [Sengoku BASARA X](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English)                                                     | PlayStation 2              | **Public Release — [Download](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0)**                         |
-| [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English)                           | Nintendo Switch            | **Private Beta Testing — access on request**                                                                                          |
+| [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English)                           | Nintendo Switch            | **Public Release — [Download v1.0](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English/releases/tag/v1.0)** |
 | [Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English)                        | PlayStation 2              | **Public Release — [Download](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English/releases/tag/v1.0-rc1)**                            |
 | [Captain Tsubasa: Challenge of the Golden Generation](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English)              | Nintendo GameCube          | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/tag/v1.0-rc1)**                     |
 | [Captain Tsubasa J](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English)                                                  | Super Nintendo (SNES)      | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1)**                       |
@@ -295,18 +295,20 @@ Translation, editing and in-game graphical localization are complete for all thr
 
 ## Newly Announced Projects — December 2026
 
-Nine new projects were announced in December. **Several remain in development; BLADE ARCUS Rebellion from Shining has entered Private Beta Testing, Sakura Wars GB2 is available as a public Release Candidate, and Saint Seiya Omega: Ultimate Cosmo has reached its final v1.0 release.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
+Nine new projects were announced in December. **Several remain in development; BLADE ARCUS Rebellion from Shining has reached its public v1.0 release, Sakura Wars GB2 is available as a public Release Candidate, and Saint Seiya Omega: Ultimate Cosmo has reached its final v1.0 release.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
 
 - **[Sengoku BASARA: Battle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English):** Development is nearing completion; Beta testing is coming soon.
 - **[Saint Seiya Omega: Ultimate Cosmo — PSP](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English):** Complete English localization. All seven Story Mode routes, combo lists, modes and options tested by a human beta tester. [Final v1.0 (R178)](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.0).
 - **[Sengoku BASARA: Chronicle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English):** Port of the official English translations from the individual Western releases of the games (Europe and North America, as applicable) to the Japanese 3DS compilation; adaptation and integration are ongoing.
 - **[Sakura Wars GB2: Mission Thunderbolt — Game Boy Color](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English):** English translation complete. [Public RC1](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1) is available. Automated emulator QA performed; full human playthroughs and feedback are welcome. [RetroGameTalk release thread](https://retrogametalk.com/threads/release-sakura-wars-gb2-gbc-english-rc1.81201/).
-- **[BLADE ARCUS Rebellion from Shining — Nintendo Switch](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English):** Port of the official English localization from the earlier PC game *Blade Arcus from Shining: Battle Arena* (2016), with new and changed Rebellion-exclusive content translated separately. **Private Beta Testing — access on request through Discord.** Testing covers localization accuracy, integration, text layout and technical compatibility.
+- **[BLADE ARCUS Rebellion from Shining — Nintendo Switch](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English):** Port of the official English localization from the earlier PC game *Blade Arcus from Shining: Battle Arena* (2016), with new and changed Rebellion-exclusive content translated separately. **Public Release — [Download v1.0](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English/releases/tag/v1.0).**
 - **[Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden — PlayStation 2](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English):** English localization of the Japanese PS2 fighting game. RC1 (R50) includes cumulative R26 corrections and narrator subtitles. [Public RC1 download](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English/releases/tag/v1.0-rc1).
 
 
 ## Latest Public Releases — December 2026
+
+- **BLADE ARCUS Rebellion from Shining — Nintendo Switch:** [Public v1.0](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English/releases/tag/v1.0), released December 25, 2026.
 
 - **Cross Edge DASH — Xbox 360:** [Public v1.0 (R307)](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0), released December 25, 2026.
 
@@ -331,7 +333,7 @@ My Discord server is the central place for project updates, Beta testing, bug re
 
 **Discord:** https://discord.gg/BF7cZzXt3U
 
-The eleven projects currently undergoing Private Beta Testing are:
+The ten projects currently undergoing Private Beta Testing are:
 
 - Sakura Wars 1
 - Sakura Wars 2
@@ -342,7 +344,6 @@ The eleven projects currently undergoing Private Beta Testing are:
 - Super Robot Wars XO
 - Sakura Wars V: Episode 0 (PlayStation 2)
 - Hundred Swords (Dreamcast)
-- BLADE ARCUS Rebellion from Shining (Nintendo Switch)
 - Sengoku BASARA 4 Sumeragi (PlayStation 3)
 
 **Beta access for these projects is private and available on request through Discord.** Contact me directly; I can authorize access for interested testers.
@@ -351,7 +352,7 @@ The eleven projects currently undergoing Private Beta Testing are:
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
-For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current eleven-project Beta recruitment.
+For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current ten-project Beta recruitment.
 
 ---
 
@@ -402,7 +403,7 @@ No original commercial game ROMs, discs or copyrighted game images are distribut
 
 Fan translations, localization work, game ports and preservation projects.
 
-**26 projects:** 8 public releases · 12 projects in Private Beta Testing · 7 projects in development.
+**26 projects:** 10 public releases · 10 projects in Private Beta Testing · 7 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -421,7 +422,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Langrisser Millennium](https://github.com/wakabayashy/Langrisser-Millennium-English)                                               | Sega Dreamcast             | **Private Beta Testing — access on request**                                                                                          |
 | [Langrisser Millennium WS: The Last Century](https://github.com/wakabayashy/Langrisser-Millennium-WS-English)                       | Bandai WonderSwan          | **Complete — [Download](https://github.com/wakabayashy/Langrisser-Millennium-WS-English/releases/tag/v1.0)**                     |
 | [Dragon Quest Heroes I & II](https://github.com/wakabayashy/Dragon-Quest-Heroes-I-II-Switch-English)                                | Nintendo Switch            | **Private Beta Testing — access on request**                                                                                          |
-| [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English)                                                   | Xbox 360                   | **Private Beta Testing — access on request**                                                                                          |
+| [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English)                                                   | Xbox 360                   | **Public Release — [Download v1.0](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0)** |
 | [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English)                                                   | Xbox 360                   | **Private Beta Testing — access on request**                                                                                          |
 | [Tengai Makyō: Ziria – Haruka Naru Jipang](https://github.com/wakabayashy/Tengai-Makyo-Ziria-Xbox360-English)                       | Xbox 360                   | **In development** — approximately 50% of dialogue translated                                                                         |
 | [Sengoku BASARA 4 Sumeragi](https://github.com/wakabayashy/Sengoku-BASARA-4-Sumeragi-English)                                       | PlayStation 3              | **Private Beta Testing — access on request**                                                                                          |
@@ -433,7 +434,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English)                      | Nintendo 3DS               | **Official English localization port — early development**                                                                            |
 | [Sakura Wars GB2: Mission Thunderbolt](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English)                                  | Game Boy Color             | **Public Release — [Download](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1)**         |
 | [Sengoku BASARA X](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English)                                                     | PlayStation 2              | **Complete — [Download](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0)**                         |
-| [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English)                           | Nintendo Switch            | **Private Beta Testing — access on request**                                                                                          |
+| [BLADE ARCUS Rebellion from Shining](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English)                           | Nintendo Switch            | **Public Release — [Download v1.0](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English/releases/tag/v1.0)** |
 | [Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English)                        | PlayStation 2              | **Public Release — [Download](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English/releases/tag/v1.0-rc1)**                            |
 | [Captain Tsubasa: Challenge of the Golden Generation](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English)              | Nintendo GameCube          | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/tag/v1.0-rc1)**                     |
 | [Captain Tsubasa J](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English)                                                  | Super Nintendo (SNES)      | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1)**                       |
@@ -704,18 +705,20 @@ Further progress updates and project information will be added as the work advan
 
 ## Newly Announced Projects — December 2026
 
-Nine new projects were announced in December. **Six remain in early development; BLADE ARCUS Rebellion from Shining has entered Private Beta Testing, and Sakura Wars GB2 and Saint Seiya Omega: Ultimate Cosmo are available as public Release Candidates.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
+Nine new projects were announced in December. **Six remain in early development; BLADE ARCUS Rebellion from Shining has reached its public v1.0 release, and Sakura Wars GB2 and Saint Seiya Omega: Ultimate Cosmo are available as public Release Candidates.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
 
 - **[Sengoku BASARA: Battle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Saint Seiya Omega: Ultimate Cosmo — PSP](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English):** The earlier RC 1.00 remains withdrawn. Corrected revision R091 includes a startup fix confirmed in the author's local testing, character-name and statistics display fixes, and English PSP game metadata. [Corrected RC 1.00 R091 is publicly available](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.00-rc); full playthrough testing remains necessary.
 - **[Sengoku BASARA: Chronicle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Chronicle-Heroes-PSP-English):** Initial in-game logo/title-screen work is visible; translation and editing are ongoing.
 - **[Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu — Nintendo 3DS](https://github.com/wakabayashy/Inazuma-Eleven-1-2-3-3DS-English):** Port of the official English translations from the individual Western releases of the games (Europe and North America, as applicable) to the Japanese 3DS compilation; adaptation and integration are ongoing.
 - **[Sakura Wars GB2: Mission Thunderbolt — Game Boy Color](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English):** English translation complete. [Public RC1](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1) is available. Automated emulator QA performed; full human playthroughs and feedback are welcome. [RetroGameTalk release thread](https://retrogametalk.com/threads/release-sakura-wars-gb2-gbc-english-rc1.81201/).
-- **[BLADE ARCUS Rebellion from Shining — Nintendo Switch](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English):** Port of the official English localization from the earlier PC game *Blade Arcus from Shining: Battle Arena* (2016), with new and changed Rebellion-exclusive content translated separately. **Private Beta Testing — access on request through Discord.** Testing covers localization accuracy, integration, text layout and technical compatibility.
+- **[BLADE ARCUS Rebellion from Shining — Nintendo Switch](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English):** Port of the official English localization from the earlier PC game *Blade Arcus from Shining: Battle Arena* (2016), with new and changed Rebellion-exclusive content translated separately. **Public Release — [Download v1.0](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English/releases/tag/v1.0).**
 - **[Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden — PlayStation 2](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English):** English localization of the Japanese PS2 fighting game. RC1 (R50) includes cumulative R26 corrections and narrator subtitles. [Public RC1 download](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English/releases/tag/v1.0-rc1).
 
 
 ## Latest Public Releases — December 2026
+
+- **BLADE ARCUS Rebellion from Shining — Nintendo Switch:** [Public v1.0](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English/releases/tag/v1.0), released December 25, 2026.
 
 - **[Captain Tsubasa J — Super Nintendo (SNES)](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English):** [Public RC1](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1). English localization of story dialogue, team setup, menus and match presentation; emulator QA performed.
 - **[Captain Tsubasa J: Challenge for the National Title — Game Boy (GB)](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English):** [Public RC1](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English/releases/tag/v1.0-rc1). Revision R027: story, menus, tutorials, credits and victory newspapers translated; all six chapters reached END in assisted emulator testing.
@@ -736,7 +739,7 @@ My Discord server is the central place for project updates, Beta testing, bug re
 
 **Discord:** https://discord.gg/BF7cZzXt3U
 
-The twelve projects currently undergoing Private Beta Testing are:
+The ten projects currently undergoing Private Beta Testing are:
 
 - Sakura Wars 1
 - Sakura Wars 2
@@ -744,11 +747,9 @@ The twelve projects currently undergoing Private Beta Testing are:
 - Sakura Wars 4
 - Langrisser Millennium (Dreamcast)
 - Dragon Quest Heroes I & II
-- Cross Edge Dash
 - Super Robot Wars XO
 - Sakura Wars V: Episode 0 (PlayStation 2)
 - Hundred Swords (Dreamcast)
-- BLADE ARCUS Rebellion from Shining (Nintendo Switch)
 - Sengoku BASARA 4 Sumeragi (PlayStation 3)
 
 **Beta access for these projects is private and available on request through Discord.** Contact me directly; I can authorize access for interested testers.
@@ -757,7 +758,7 @@ The twelve projects currently undergoing Private Beta Testing are:
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
-For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current twelve-project Beta recruitment.
+For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current ten-project Beta recruitment.
 
 ---
 
