@@ -2,11 +2,11 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**25 projects:** 8 public releases · 12 projects in Private Beta Testing · 5 projects in development.
+**25 projects:** 9 public releases · 11 projects in Private Beta Testing · 5 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
-This page is the central overview of my current projects. Statuses were updated on **December 24, 2026**.
+This page is the central overview of my current projects. Statuses were updated on **December 25, 2026**.
 
 ## Project Status Overview
 
@@ -21,7 +21,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Langrisser Millennium](https://github.com/wakabayashy/Langrisser-Millennium-English)                                               | Sega Dreamcast             | **Private Beta Testing — access on request**                                                                                          |
 | [Langrisser Millennium WS: The Last Century](https://github.com/wakabayashy/Langrisser-Millennium-WS-English)                       | Bandai WonderSwan          | **Public Release — [Download](https://github.com/wakabayashy/Langrisser-Millennium-WS-English/releases/tag/v1.0)**                     |
 | [Dragon Quest Heroes I & II](https://github.com/wakabayashy/Dragon-Quest-Heroes-I-II-Switch-English)                                | Nintendo Switch            | **Private Beta Testing — access on request**                                                                                          |
-| [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English)                                                   | Xbox 360                   | **Private Beta Testing — access on request**                                                                                          |
+| [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English)                                                   | Xbox 360                   | **Public Release — [Download v1.0](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0)** |
 | [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English)                                                   | Xbox 360                   | **Private Beta Testing — access on request**                                                                                          |
 | [Tengai Makyō: Ziria – Haruka Naru Jipang](https://github.com/wakabayashy/Tengai-Makyo-Ziria-Xbox360-English)                       | Xbox 360                   | **In development** — approximately 50% of dialogue translated                                                                         |
 | [Sengoku BASARA 4 Sumeragi](https://github.com/wakabayashy/Sengoku-BASARA-4-Sumeragi-English)                                       | PlayStation 3              | **Private Beta Testing — access on request**                                                                                          |
@@ -221,18 +221,12 @@ The current Beta is being tested by players. Feedback is used to identify transl
 
 ## 🎮 Cross Edge Dash — Xbox 360
 
-**Status: Private Beta Testing — access on request**
+**Status: Complete — [Public v1.0 (R307)](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0)**
 
-The English translation of Cross Edge Dash uses the **official English PS3 localization** for the original content shared with Cross Edge.
+Official English PS3 localization port with AI-assisted translation of Xbox 360-exclusive content. Three beta testers completed the game. The standalone XDelta package integrates cumulative executable fixes, including DLC costume portraits and quick reset fixes. Xenia tested; physical Xbox 360 hardware validation pending.
 
-Additional Japanese content exclusive to the Xbox 360 version is translated separately using AI assistance. The aim is to preserve the official localization wherever it already exists while making the Xbox 360-exclusive material accessible in English.
-
-The project is undergoing Private Beta Testing. Feedback is needed on the main story, dialogue, events, menus, battles, equipment, Coliseum mode, Xbox 360-exclusive content and any remaining technical or text issues.
-
-**Beta access:** Private, available on request through Discord. Contact me to request access; I can authorize testers individually.
-
-- [RetroGameTalk project thread](https://retrogametalk.com/threads/english-translation-cross-edge-dash-xbox-360-enhanced-version-official-ps3-translation.71908/)
 - [GitHub repository](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English)
+- [Download v1.0](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0)
 
 ---
 
@@ -314,6 +308,8 @@ Nine new projects were announced in December. **Several remain in development; B
 
 ## Latest Public Releases — December 2026
 
+- **Cross Edge DASH — Xbox 360:** [Public v1.0 (R307)](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0), released December 25, 2026.
+
 - **Saint Seiya Omega: Ultimate Cosmo — PSP:** [Final English v1.0 (R178)](https://github.com/wakabayashy/Saint-Seiya-Omega-Ultimate-Cosmo-PSP-English/releases/tag/v1.0), released December 24, 2026. All seven story routes and all modes validated by the beta tester.
 
 - **[Captain Tsubasa J — Super Nintendo (SNES)](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English):** [Public RC1](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1). English localization of story dialogue, team setup, menus and match presentation; emulator QA performed.
@@ -335,7 +331,7 @@ My Discord server is the central place for project updates, Beta testing, bug re
 
 **Discord:** https://discord.gg/BF7cZzXt3U
 
-The twelve projects currently undergoing Private Beta Testing are:
+The eleven projects currently undergoing Private Beta Testing are:
 
 - Sakura Wars 1
 - Sakura Wars 2
@@ -343,7 +339,6 @@ The twelve projects currently undergoing Private Beta Testing are:
 - Sakura Wars 4
 - Langrisser Millennium (Dreamcast)
 - Dragon Quest Heroes I & II
-- Cross Edge Dash
 - Super Robot Wars XO
 - Sakura Wars V: Episode 0 (PlayStation 2)
 - Hundred Swords (Dreamcast)
@@ -356,11 +351,13 @@ The twelve projects currently undergoing Private Beta Testing are:
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
-For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current twelve-project Beta recruitment.
+For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current eleven-project Beta recruitment.
 
 ---
 
 ## GitHub
+
+- [Cross Edge DASH (Xbox 360) — Download v1.0](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0)
 
 - [RetroGameTalk — November 2026 project overview](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)
 - [Sakura Wars: In Hot Blood (PS2)](https://github.com/wakabayashy/Sakura-Wars-In-Hot-Blood-PS2-English)
