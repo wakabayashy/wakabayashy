@@ -234,9 +234,9 @@ Official English PS3 localization port with AI-assisted translation of Xbox 360-
 
 **Status: Complete RC 1.0 — public release package prepared; upload pending**
 
-AI-assisted English translation with a comprehensive graphical/UI overhaul, harmonized story and battle scripts, and an optional dialogue backlog. The game has been completed from beginning to end by a human beta tester.
+AI-assisted English translation with a comprehensive graphical/UI overhaul, harmonized story and battle scripts, and an optional In-Box Dialogue Backlog created by **theoldnile**. The game has been completed from beginning to end by a human beta tester.
 
-**Special thanks to theoldnile** for taking over my original graphical editing work and reworking the entire UI, and **to gethn7** for completing a full beta playthrough from start to finish. Their enormous contributions made this release possible. Feedback and bug reports remain welcome.
+**Special thanks to theoldnile** for taking over my original graphical editing work and reworking the entire UI, as well as creating the optional In-Box Dialogue Backlog feature, and **to gethn7** for completing a full beta playthrough from start to finish. Their enormous contributions made this release possible. Feedback and bug reports remain welcome.
 
 - [GitHub repository](https://github.com/wakabayashy/Super-Robot-Wars-XO-English)
 - [Releases page](https://github.com/wakabayashy/Super-Robot-Wars-XO-English/releases)
@@ -380,7 +380,7 @@ There are **25 projects** in the main project overview. The profile repository r
 
 ## Community Acknowledgements
 
-- **theoldnile:** Took over my original Super Robot Wars XO graphical editing work and comprehensively reworked the entire user interface.
+- **theoldnile:** Took over my original Super Robot Wars XO graphical editing work and comprehensively reworked the entire user interface; also created the optional In-Box Dialogue Backlog feature.
 - **gethn7:** Completed the entire Super Robot Wars XO beta from beginning to end. Huge thanks to both contributors for their dedication and for making the complete RC 1.0 possible.
 
 - **Veiga117:** Main developer of Tengai Makyō: Ziria, responsible for translation, editing, technical research and patch development.
