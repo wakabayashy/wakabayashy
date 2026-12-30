@@ -2,11 +2,11 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**25 projects:** 10 completed and publicly released projects · 10 projects in Private Beta Testing · 5 projects in development.
+**25 projects:** 10 completed and publicly released projects · 1 complete RC awaiting publication · 9 projects in Private Beta Testing · 5 projects in development.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
-This page is the central overview of my current projects. Statuses were updated on **December 26, 2026**.
+This page is the central overview of my current projects. Statuses were updated on **December 30, 2026**.
 
 ## Project Status Overview
 
@@ -22,7 +22,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Langrisser Millennium WS: The Last Century](https://github.com/wakabayashy/Langrisser-Millennium-WS-English)                       | Bandai WonderSwan          | **Public Release — [Download](https://github.com/wakabayashy/Langrisser-Millennium-WS-English/releases/tag/v1.0)**                     |
 | [Dragon Quest Heroes I & II](https://github.com/wakabayashy/Dragon-Quest-Heroes-I-II-Switch-English)                                | Nintendo Switch            | **Private Beta Testing — access on request**                                                                                          |
 | [Cross Edge Dash](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English)                                                   | Xbox 360                   | **Public Release — [Download v1.0](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0)** |
-| [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English)                                                   | Xbox 360                   | **Private Beta Testing — access on request**                                                                                          |
+| [Super Robot Wars XO](https://github.com/wakabayashy/Super-Robot-Wars-XO-English)                                                   | Xbox 360                   | **RC 1.0 — full release prepared; upload pending** |
 | [Tengai Makyō: Ziria – Haruka Naru Jipang](https://github.com/wakabayashy/Tengai-Makyo-Ziria-Xbox360-English)                       | Xbox 360                   | **In development** — approximately 50% of dialogue translated                                                                         |
 | [Sengoku BASARA 4 Sumeragi](https://github.com/wakabayashy/Sengoku-BASARA-4-Sumeragi-English)                                       | PlayStation 3              | **Private Beta Testing — access on request**                                                                                          |
 | [Sengoku BASARA HD Collection](https://github.com/wakabayashy/Sengoku-BASARA-HD-Collection-English)                                 | PlayStation 3              | **Finalization in progress** — translation, editing and in-game graphics complete; opening movies in progress                                                                                               |
@@ -232,15 +232,14 @@ Official English PS3 localization port with AI-assisted translation of Xbox 360-
 
 ## 🤖 Super Robot Wars XO — Xbox 360
 
-**Status: Private Beta Testing — access on request**
+**Status: Complete RC 1.0 — public release package prepared; upload pending**
 
-The AI-assisted English translation project is currently undergoing Beta testing.
+AI-assisted English translation with a comprehensive graphical/UI overhaul, harmonized story and battle scripts, and an optional dialogue backlog. The game has been completed from beginning to end by a human beta tester.
 
-The work includes translated game text and interface elements. The current testing phase is used to identify remaining translation, layout, UI and gameplay issues before further corrections are prepared.
-
-**Beta access:** Private, available on request through Discord. Contact me to request access; I can authorize testers individually.
+**Special thanks to theoldnile** for taking over my original graphical editing work and reworking the entire UI, and **to gethn7** for completing a full beta playthrough from start to finish. Their enormous contributions made this release possible. Feedback and bug reports remain welcome.
 
 - [GitHub repository](https://github.com/wakabayashy/Super-Robot-Wars-XO-English)
+- [Releases page](https://github.com/wakabayashy/Super-Robot-Wars-XO-English/releases)
 
 ---
 
@@ -332,7 +331,7 @@ My Discord server is the central place for project updates, Beta testing, bug re
 
 **Discord:** https://discord.gg/BF7cZzXt3U
 
-The ten projects currently undergoing Private Beta Testing are:
+The nine projects currently undergoing Private Beta Testing are:
 
 - Sakura Wars 1
 - Sakura Wars 2
@@ -340,7 +339,6 @@ The ten projects currently undergoing Private Beta Testing are:
 - Sakura Wars 4
 - Langrisser Millennium (Dreamcast)
 - Dragon Quest Heroes I & II
-- Super Robot Wars XO
 - Sakura Wars V: Episode 0 (PlayStation 2)
 - Hundred Swords (Dreamcast)
 - Sengoku BASARA 4 Sumeragi (PlayStation 3)
@@ -351,7 +349,7 @@ The ten projects currently undergoing Private Beta Testing are:
 
 When reporting an issue, please include a screenshot when possible, the location or event where it occurred, what you were doing, and the console or emulator used. Reproducible reports are especially helpful.
 
-For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current ten-project Beta recruitment.
+For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue translation reaches 100%; it is not part of the current nine-project Beta recruitment.
 
 ---
 
@@ -381,6 +379,9 @@ There are **25 projects** in the main project overview. The profile repository r
 ---
 
 ## Community Acknowledgements
+
+- **theoldnile:** Took over my original Super Robot Wars XO graphical editing work and comprehensively reworked the entire user interface.
+- **gethn7:** Completed the entire Super Robot Wars XO beta from beginning to end. Huge thanks to both contributors for their dedication and for making the complete RC 1.0 possible.
 
 - **Veiga117:** Main developer of Tengai Makyō: Ziria, responsible for translation, editing, technical research and patch development.
 - **Cloogr:** Collaboration on Langrisser Millennium WS: The Last Century.
