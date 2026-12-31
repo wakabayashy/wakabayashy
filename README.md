@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**28 projects:** 10 completed and publicly released projects · 1 complete RC awaiting publication · 9 projects in Private Beta Testing · 8 projects in development or finalization.
+**29 projects:** 10 completed and publicly released projects · 2 complete patch packages awaiting publication · 9 projects in Private Beta Testing · 8 projects in development or finalization.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -41,6 +41,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Guilty Gear X Plus](https://github.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English) | PlayStation 2 | **Localization complete — final quality checks in progress** |
 | [Melty Blood: Actress Again](https://github.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English) | PlayStation 2 | **Official PC localization port — final quality checks in progress** |
 | [Melty Blood: Act Cadenza](https://github.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English) | PlayStation 2 | **New English translation — final quality checks in progress** |
+| Ring ni Kakero | Super Nintendo / Super Famicom | **English IPS patch prepared — public release pending upload** |
 
 ---
 
@@ -334,6 +335,12 @@ Several new projects were announced in December. **Several remain in development
 - **[Hokuto no Ken: Shinpan no Sōsōsei Kengō Retsuden — PlayStation 2](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English):** English localization of the Japanese PS2 fighting game. RC1 (R50) includes cumulative R26 corrections and narrator subtitles. [Public RC1 download](https://github.com/wakabayashy/Hokuto-No-Ken-PS2-English/releases/tag/v1.0-rc1).
 
 
+### Ring ni Kakero — Super Nintendo / Super Famicom
+
+**Status: English IPS patch prepared — public release pending upload.**
+
+English fan localization of the 1998 Super Famicom boxing game based on Masami Kurumada's manga, with English story and battle dialogue, fighter selection, menus and game modes. The project is another occasion to thank my longtime friends at **Kurumada Legends** and **Shadow Scanlations**, with whom I collaborate on Kurumada-related projects through Anime-Heart, sharing editing resources and PSD files and supporting each other's work.
+
 ## Latest Public Releases — December 2026
 
 - **BLADE ARCUS Rebellion from Shining — Nintendo Switch:** [Public v1.0](https://github.com/wakabayashy/Blade-Arcus-Rebellion-Switch-English/releases/tag/v1.0), released December 25, 2026.
@@ -404,7 +411,7 @@ For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue trans
 
 **[Visit the wakabayashy GitHub profile](https://github.com/wakabayashy)** for the central project overview, available repositories and published releases.
 
-There are **28 projects** in the main project overview. The profile repository retains additional project notes and the central overview. Only publicly available releases are linked.
+There are **29 projects** in the main project overview. The profile repository retains additional project notes and the central overview. Only publicly available releases are linked.
 
 ---
 
@@ -420,6 +427,7 @@ There are **28 projects** in the main project overview. The profile repository r
 - **Darkroder92:** Permission to use his logos for Sakura Wars 4 and Super Robot Wars XO.
 - **The_Opponent:** Shared Sakura Wars 3 work and resources on GitHub.
 - **ateam:** Brought The_Opponent's repository to my attention.
+- **Kurumada Legends and Shadow Scanlations:** Longtime friends and collaborators on Masami Kurumada projects alongside Anime-Heart, sharing graphical editing resources and supporting each other's work, including Ring ni Kakero.
 - Thanks to all other testers and contributors for their reports and support.
 
 ---
