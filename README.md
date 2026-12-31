@@ -2,11 +2,11 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**25 projects:** 10 completed and publicly released projects · 1 complete RC awaiting publication · 9 projects in Private Beta Testing · 5 projects in development.
+**26 projects:** 10 completed and publicly released projects · 1 complete RC awaiting publication · 9 projects in Private Beta Testing · 6 projects in development or finalization.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
-This page is the central overview of my current projects. Statuses were updated on **December 30, 2026**.
+This page is the central overview of my current projects. Statuses were updated on **December 31, 2026**.
 
 ## Project Status Overview
 
@@ -37,6 +37,8 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Captain Tsubasa: Challenge of the Golden Generation](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English)              | Nintendo GameCube          | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/tag/v1.0-rc1.1)**                     |
 | [Captain Tsubasa J](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English)                                                  | Super Nintendo (SNES)      | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1)**                       |
 | [Captain Tsubasa J: Challenge for the National Title](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English)                  | Game Boy (GB)              | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English/releases/tag/v1.0-rc1)**                         |
+
+| Guilty Gear X Plus | PlayStation 2 | **Localization complete — final quality checks in progress (repository in preparation)** |
 
 ---
 
@@ -294,6 +296,14 @@ Translation, editing and in-game graphical localization are complete for all thr
 
 ## Newly Announced Projects — December 2026
 
+### Guilty Gear X Plus — PlayStation 2 (SLPS-20137)
+
+**Status: Localization complete — final quality checks in progress.**
+
+This project ports the official English PlayStation 2 localization of Guilty Gear X to the Japanese enhanced release, Guilty Gear X Plus. Content exclusive to Plus, including its additional characters and associated story, endings and interface content, has been translated separately. Story Mode, endings, game modes, menus and command lists are translated. Final testing and patch preparation remain before publication. No public patch is available yet.
+
+This is the first of three upcoming PlayStation 2 fighting-game localization projects. The dedicated repository is being prepared.
+
 Several new projects were announced in December. **Several remain in development; BLADE ARCUS Rebellion from Shining has reached its public v1.0 release, Sakura Wars GB2 is available as a public Release Candidate, and Saint Seiya Omega: Ultimate Cosmo has reached its final v1.0 release.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
 
 - **[Sengoku BASARA: Battle Heroes — PSP](https://github.com/wakabayashy/Sengoku-BASARA-Battle-Heroes-PSP-English):** English localization is well advanced. A first gallery of screenshots showcasing the current build is available.
@@ -374,7 +384,7 @@ For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue trans
 
 **[Visit the wakabayashy GitHub profile](https://github.com/wakabayashy)** for the central project overview, available repositories and published releases.
 
-There are **25 projects** in the main project overview. The profile repository retains additional project notes and the central overview. Only publicly available releases are linked.
+There are **26 projects** in the main project overview. The profile repository retains additional project notes and the central overview. Only publicly available releases are linked.
 
 ---
 
