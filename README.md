@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**27 projects:** 10 completed and publicly released projects · 1 complete RC awaiting publication · 9 projects in Private Beta Testing · 7 projects in development or finalization.
+**28 projects:** 10 completed and publicly released projects · 1 complete RC awaiting publication · 9 projects in Private Beta Testing · 8 projects in development or finalization.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -39,7 +39,8 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Captain Tsubasa J: Challenge for the National Title](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English)                  | Game Boy (GB)              | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English/releases/tag/v1.0-rc1)**                         |
 
 | [Guilty Gear X Plus](https://github.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English) | PlayStation 2 | **Localization complete — final quality checks in progress** |
-| Melty Blood: Actress Again | PlayStation 2 | **Official PC localization port — final quality checks in progress (repository in preparation)** |
+| [Melty Blood: Actress Again](https://github.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English) | PlayStation 2 | **Official PC localization port — final quality checks in progress** |
+| [Melty Blood: Act Cadenza](https://github.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English) | PlayStation 2 | **New English translation — final quality checks in progress** |
 
 ---
 
@@ -311,7 +312,17 @@ This is the first of three upcoming PlayStation 2 fighting-game localization pro
 
 **Status: Localization nearly complete — final quality checks in progress.**
 
-Port of the official PC English localization of Melty Blood: Actress Again Current Code to the original Japanese PS2 release, with PS2-specific content translated and adapted separately where needed. Story dialogue, endings, game modes and interface content are being finalized. Remaining Japanese graphical labels and presentation details are undergoing review. No patch is publicly available yet; the dedicated repository is being prepared.
+Port of the official PC English localization of Melty Blood: Actress Again Current Code to the original Japanese PS2 release, with PS2-specific content translated and adapted separately where needed. Story dialogue, endings, game modes and interface content are being finalized. Remaining Japanese graphical labels and presentation details are undergoing review. No patch is publicly available yet.
+
+- [GitHub repository](https://github.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English)
+
+### Melty Blood: Act Cadenza — PlayStation 2 (SLPM-66438)
+
+**Status: Localization nearly complete — final quality checks in progress.**
+
+Unlike the Actress Again project, this is a new English translation of the original Japanese PlayStation 2 game, not a port of an existing official localization. The story, character endings, game modes and interface text have been translated; remaining graphical labels and presentation details are being checked before public release.
+
+- [GitHub repository](https://github.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English)
 
 Several new projects were announced in December. **Several remain in development; BLADE ARCUS Rebellion from Shining has reached its public v1.0 release, Sakura Wars GB2 is available as a public Release Candidate, and Saint Seiya Omega: Ultimate Cosmo has reached its final v1.0 release.** In addition, Sengoku BASARA X v1.0 was released separately on December 9, 2026.
 
@@ -393,7 +404,7 @@ For Tengai Makyō: Ziria, tester recruitment is planned after the dialogue trans
 
 **[Visit the wakabayashy GitHub profile](https://github.com/wakabayashy)** for the central project overview, available repositories and published releases.
 
-There are **27 projects** in the main project overview. The profile repository retains additional project notes and the central overview. Only publicly available releases are linked.
+There are **28 projects** in the main project overview. The profile repository retains additional project notes and the central overview. Only publicly available releases are linked.
 
 ---
 
