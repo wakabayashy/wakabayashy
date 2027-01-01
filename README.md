@@ -6,7 +6,7 @@ Fan translations, localization work, game ports and preservation projects.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
-This page is the central overview of my current projects. Statuses were updated on **December 31, 2026**.
+This page is the central overview of my current projects. Statuses were updated on **January 1, 2027**.
 
 ## Project Status Overview
 
@@ -38,10 +38,10 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Captain Tsubasa J](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English)                                                  | Super Nintendo (SNES)      | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1)**                       |
 | [Captain Tsubasa J: Challenge for the National Title](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English)                  | Game Boy (GB)              | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English/releases/tag/v1.0-rc1)**                         |
 
-| [Guilty Gear X Plus](https://github.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English) | PlayStation 2 | **Localization complete — final quality checks in progress** |
-| [Melty Blood: Actress Again](https://github.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English) | PlayStation 2 | **Official PC localization port — final quality checks in progress** |
-| [Melty Blood: Act Cadenza](https://github.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English) | PlayStation 2 | **New English translation — final quality checks in progress** |
-| [Ring ni Kakero](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English) | Super Nintendo / Super Famicom | **Public RC 1.0 — [Download IPS](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English/raw/refs/heads/main/RnK_English.ips); public testing welcome** |
+| [Guilty Gear X Plus](https://github.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English) | PlayStation 2 | **Announced — patch not yet publicly available** |
+| [Melty Blood: Actress Again](https://github.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English) | PlayStation 2 | **Announced — patch not yet publicly available** |
+| [Melty Blood: Act Cadenza](https://github.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English) | PlayStation 2 | **Announced — patch not yet publicly available** |
+| [Ring ni Kakero](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English) | Super Nintendo / Super Famicom | **Public Release — RC 1.0 — [Download IPS](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English/raw/refs/heads/main/RnK_English.ips); public testing welcome** |
 
 ---
 
@@ -337,13 +337,13 @@ Several new projects were announced in December. **Several remain in development
 
 ### Ring ni Kakero — Super Nintendo / Super Famicom
 
-**Status: Public RC 1.0 — [Download IPS](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English/raw/refs/heads/main/RnK_English.ips).** No private beta testing has been conducted; public testers and bug reports are welcome. Corrections will follow as issues are reported.
+**Status: Public Release — RC 1.0 — [Download IPS](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English/raw/refs/heads/main/RnK_English.ips).** No private beta testing has been conducted; public testers and bug reports are welcome. Corrections will follow as issues are reported.
 
 English fan localization of the 1998 Super Famicom boxing game based on Masami Kurumada's manga, with English story and battle dialogue, fighter selection, menus and game modes. The project is another occasion to thank my longtime friends at **Kurumada Legends** and **Shadow Scanlations**, with whom I collaborate on Kurumada-related projects through Anime-Heart, sharing editing resources and PSD files and supporting each other's work.
 
 ## Latest Public Releases — January 2027
 
-- **Ring ni Kakero — Super Nintendo / Super Famicom:** [Public RC 1.0 IPS patch](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English/raw/refs/heads/main/RnK_English.ips), released January 1, 2027. Open to public testing; no private beta was held.
+- **Ring ni Kakero — Super Nintendo / Super Famicom:** [Public Release RC 1.0 IPS patch](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English/raw/refs/heads/main/RnK_English.ips), released January 1, 2027. Open to public testing; no private beta was held.
 
 ## Latest Public Releases — December 2026
 
