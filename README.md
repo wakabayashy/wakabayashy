@@ -2,7 +2,7 @@
 
 Fan translations, localization work, game ports and preservation projects.
 
-**29 projects:** 10 completed and publicly released projects · 2 complete patch packages awaiting publication · 9 projects in Private Beta Testing · 8 projects in development or finalization.
+**29 projects:** 11 publicly released projects (including Release Candidates) · 1 complete patch package awaiting publication · 9 projects in Private Beta Testing · 8 projects in development or finalization.
 
 **[RetroGameTalk — All My Projects Overview (December 2026)](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)**
 
@@ -41,7 +41,7 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Guilty Gear X Plus](https://github.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English) | PlayStation 2 | **Localization complete — final quality checks in progress** |
 | [Melty Blood: Actress Again](https://github.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English) | PlayStation 2 | **Official PC localization port — final quality checks in progress** |
 | [Melty Blood: Act Cadenza](https://github.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English) | PlayStation 2 | **New English translation — final quality checks in progress** |
-| Ring ni Kakero | Super Nintendo / Super Famicom | **English IPS patch prepared — public release pending upload** |
+| [Ring ni Kakero](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English) | Super Nintendo / Super Famicom | **Public RC 1.0 — [Download IPS](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English/raw/refs/heads/main/RnK_English.ips); public testing welcome** |
 
 ---
 
@@ -337,9 +337,13 @@ Several new projects were announced in December. **Several remain in development
 
 ### Ring ni Kakero — Super Nintendo / Super Famicom
 
-**Status: English IPS patch prepared — public release pending upload.**
+**Status: Public RC 1.0 — [Download IPS](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English/raw/refs/heads/main/RnK_English.ips).** No private beta testing has been conducted; public testers and bug reports are welcome. Corrections will follow as issues are reported.
 
 English fan localization of the 1998 Super Famicom boxing game based on Masami Kurumada's manga, with English story and battle dialogue, fighter selection, menus and game modes. The project is another occasion to thank my longtime friends at **Kurumada Legends** and **Shadow Scanlations**, with whom I collaborate on Kurumada-related projects through Anime-Heart, sharing editing resources and PSD files and supporting each other's work.
+
+## Latest Public Releases — January 2027
+
+- **Ring ni Kakero — Super Nintendo / Super Famicom:** [Public RC 1.0 IPS patch](https://github.com/wakabayashy/Ring-ni-Kakero-SNES-English/raw/refs/heads/main/RnK_English.ips), released January 1, 2027. Open to public testing; no private beta was held.
 
 ## Latest Public Releases — December 2026
 
@@ -358,7 +362,7 @@ For these three RCs, all playthrough testing so far was performed by ChatGPT usi
 - **[Sengoku BASARA X — PlayStation 2](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English):** Complete English patch, [v1.0 publicly released on December 9, 2026](https://github.com/wakabayashy/Sengoku-BASARA-X-PS2-English/releases/tag/v1.0). The game has been extensively tested. The localization includes the title screen, menus, character and stage selection, move displays, battle interface, gallery and opening subtitles. Players are welcome to report any remaining bugs.
 - **[Captain Tsubasa: Challenge of the Golden Generation — Nintendo GameCube](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English):** [Public English RC1.1 is available](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/tag/v1.0-rc1.1). The Windows installer applies the localization to the user's own clean Japanese ISO (GKTJA4) and creates a separate English ISO; the original is not modified. No complete human playthrough has been performed yet. Player feedback and bug reports are welcome.
 
-Public releases, including Release Candidates, are considered completed projects; further updates are reserved for reported issues. Please be patient with the projects still in development. Sakura Wars GB2 and both Captain Tsubasa J translations are available as public Release Candidates. Saint Seiya Omega: Ultimate Cosmo is complete and available as final v1.0. Sengoku BASARA X v1.0 is available now.
+Public releases include Release Candidates; further updates may address reported issues. Some RCs, including Ring ni Kakero, are open to public testing without prior private beta testing. Please be patient with the projects still in development. Sakura Wars GB2 and both Captain Tsubasa J translations are available as public Release Candidates. Saint Seiya Omega: Ultimate Cosmo is complete and available as final v1.0. Sengoku BASARA X v1.0 is available now.
 
 ---
 
