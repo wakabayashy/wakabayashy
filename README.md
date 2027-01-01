@@ -37,7 +37,6 @@ This page is the central overview of my current projects. Statuses were updated 
 | [Captain Tsubasa: Challenge of the Golden Generation](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English)              | Nintendo GameCube          | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/tag/v1.0-rc1.1)**                     |
 | [Captain Tsubasa J](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English)                                                  | Super Nintendo (SNES)      | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-J-SNES-English/releases/tag/v1.0-rc1)**                       |
 | [Captain Tsubasa J: Challenge for the National Title](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English)                  | Game Boy (GB)              | **Public Release — [Download](https://github.com/wakabayashy/Captain-Tsubasa-J-GB-English/releases/tag/v1.0-rc1)**                         |
-
 | [Guilty Gear X Plus](https://github.com/wakabayashy/Guilty-Gear-X-Plus-PS2-English) | PlayStation 2 | **Announced — patch not yet publicly available** |
 | [Melty Blood: Actress Again](https://github.com/wakabayashy/Melty-Blood-Actress-Again-PS2-English) | PlayStation 2 | **Announced — patch not yet publicly available** |
 | [Melty Blood: Act Cadenza](https://github.com/wakabayashy/Melty-Blood-Act-Cadenza-PS2-English) | PlayStation 2 | **Announced — patch not yet publicly available** |
